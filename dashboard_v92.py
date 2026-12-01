@@ -14,7 +14,7 @@ st.set_page_config(page_title='PharmaIntel AI | Research Command Centre', page_i
 st.markdown("""<style>
 .block-container{padding-top:4.5rem !important;max-width:1500px} [data-testid="stMetric"]{background:white;border:1px solid #dce5ee;border-radius:14px;padding:11px;box-shadow:0 3px 12px #17364a08} [data-testid="stSidebar"]{border-right:1px solid #dce5ee} .hero{padding:12px 22px;border-radius:16px;background:linear-gradient(115deg,#102c43,#087f83);color:white;margin-bottom:8px} .hero h1{color:white;margin:0;font-size:1.7rem;letter-spacing:-1px} .hero p{margin:8px 0 0;color:#d5f5ef} .eyebrow{font-size:11px;letter-spacing:2px;color:#9ce2dd;font-weight:700} [data-testid="stExpander"]{background:white;border-radius:12px} h2{letter-spacing:-.6px}
 </style>""",unsafe_allow_html=True)
-st.markdown('<div class="hero"><div class="eyebrow">SECTOR INTELLIGENCE / RESEARCH TERMINAL</div><h1>PharmaIntel AI</h1><p>Financial analytics · ESG · Regulatory intelligence | V9.2</p></div>',unsafe_allow_html=True)
+st.markdown('<div class="hero"><div class="eyebrow">SECTOR INTELLIGENCE / RESEARCH TERMINAL</div><h1>PharmaIntel AI</h1><p>Financial analytics · ESG · Regulatory intelligence | V9.3</p></div>',unsafe_allow_html=True)
 
 def load(path, default):
     try: return json.loads((ROOT/path).read_text(encoding='utf-8'))
@@ -31,11 +31,11 @@ flags=pd.DataFrame(snapshot.get('flags',[]),columns=['company','issue'])
 historical_flags=pd.DataFrame(snapshot.get('historical_flags',[]),columns=['company','issue'])
 with st.sidebar:
     st.title('Intelligence workspace')
-    st.caption('PHARMAINTEL / V9.2')
+    st.caption('PHARMAINTEL / V9.3')
     page=st.radio('Navigation',['Decision analytics','Executive overview','AI research lab','Financial intelligence','ESG observatory','Regulatory intelligence','Competitive benchmarking','Evidence & audit','Company dossiers','Research history','Methodology'])
     selected=st.multiselect('Companies',sorted(set(records)|set(obs.company)),default=sorted(set(records)|set(obs.company)))
-    st.caption('Public demonstration · no API calls or credentials required.')
-    st.caption('V9.2 · Research prototype · Review required')
+    st.caption('Demo data needs no API keys · optional BYOK research.')
+    st.caption('V9.3 · Research prototype · Review required')
 rs=[records[c] for c in selected if c in records]
 if not obs.empty: obs=obs[obs.company.isin(selected)]
 if not flags.empty: flags=flags[flags.company.isin(selected)]
@@ -253,10 +253,8 @@ elif page=='Methodology':
     st.write('Ratios use compatible inputs from the same source and period. Operating income, EBIT and EBITDA are kept distinct. Source tiers are heuristics, not independent verification. Missing observations are not zero; competing values are not averaged. Local SQLite storage is not guaranteed durable on cloud hosting.')
     st.write('Quantitative extraction is pattern-based and incomplete. Review full primary filings before using financial, regulatory or sustainability claims.')
 else:
-    st.header('AI research lab')
-    st.info('Live research is disabled in this public edition. The local CLI supports Gemini and Tavily with your own credentials.')
-    st.markdown('**Research workflow:** Company request → LangGraph planning → Tavily retrieval → Gemini structured extraction → quality screening → report export.')
-    st.write('Explore the bundled company dossiers and decision analytics without API keys.')
+    from live_research import render_live
+    render_live()
 
 st.divider()
 st.caption('PharmaIntel AI · Developed by Sayak Pranab Ghosh · Research prototype, not investment advice. All observations require independent verification.')

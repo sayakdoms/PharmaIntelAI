@@ -33,3 +33,7 @@ Thumbs.db
 *.log
 *.tmp
 *.zip
+
+*.bak
+live_research.json
+live_research.xlsx
