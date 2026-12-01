@@ -1,0 +1,4031 @@
+{
+  "observations": [
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "revenue",
+      "value": 16983.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "source-reported revenue",
+      "source_id": "S3",
+      "url": "https://www.facebook.com/BusinessToday/videos/glenmark-pharmaceuticals-reported-fy26-consolidated-revenue-of-16983-crore-up-27/2226506704844943",
+      "method": "reported",
+      "status": "review_required",
+      "note": "FY26 inferred from surrounding snippet; review linkage.",
+      "evidence": [
+        {
+          "source_id": "S3",
+          "url": "https://www.facebook.com/BusinessToday/videos/glenmark-pharmaceuticals-reported-fy26-consolidated-revenue-of-16983-crore-up-27/2226506704844943"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://www.facebook.com/BusinessToday/videos/glenmark-pharmaceuticals-reported-fy26-consolidated-revenue-of-16983-crore-up-27/2226506704844943"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "scope_1_emissions",
+      "value": 13407.0,
+      "unit": "tCO2e",
+      "period": "FY2026",
+      "basis": "reported emissions",
+      "source_id": "S9",
+      "url": "https://glenmark.b-cdn.net/gpl_pdfs/investors/reports_presentations/Annual%20Report%202025-26%20%28Low%20Version%29.pdf",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Reporting boundary requires review.",
+      "evidence": [
+        {
+          "source_id": "S9",
+          "url": "https://glenmark.b-cdn.net/gpl_pdfs/investors/reports_presentations/Annual%20Report%202025-26%20%28Low%20Version%29.pdf"
+        },
+        {
+          "source_id": "S9",
+          "url": "https://glenmark.b-cdn.net/gpl_pdfs/investors/reports_presentations/Annual%20Report%202025-26%20%28Low%20Version%29.pdf"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "scope_2_emissions",
+      "value": 77331.0,
+      "unit": "tCO2e",
+      "period": "FY2026",
+      "basis": "reported emissions",
+      "source_id": "S9",
+      "url": "https://glenmark.b-cdn.net/gpl_pdfs/investors/reports_presentations/Annual%20Report%202025-26%20%28Low%20Version%29.pdf",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Reporting boundary requires review.",
+      "evidence": [
+        {
+          "source_id": "S9",
+          "url": "https://glenmark.b-cdn.net/gpl_pdfs/investors/reports_presentations/Annual%20Report%202025-26%20%28Low%20Version%29.pdf"
+        },
+        {
+          "source_id": "S9",
+          "url": "https://glenmark.b-cdn.net/gpl_pdfs/investors/reports_presentations/Annual%20Report%202025-26%20%28Low%20Version%29.pdf"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "renewable_energy_share",
+      "value": 17.0,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "reported energy share",
+      "source_id": "S9",
+      "url": "https://glenmark.b-cdn.net/gpl_pdfs/investors/reports_presentations/Annual%20Report%202025-26%20%28Low%20Version%29.pdf",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Check denominator and boundary.",
+      "evidence": [
+        {
+          "source_id": "S9",
+          "url": "https://glenmark.b-cdn.net/gpl_pdfs/investors/reports_presentations/Annual%20Report%202025-26%20%28Low%20Version%29.pdf"
+        },
+        {
+          "source_id": "S9",
+          "url": "https://glenmark.b-cdn.net/gpl_pdfs/investors/reports_presentations/Annual%20Report%202025-26%20%28Low%20Version%29.pdf"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "revenue",
+      "value": 27827.8,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "source-reported revenue",
+      "source_id": "S1",
+      "url": "https://koalagains.com/stocks/NSE/CIPLA/financial-statement-analysis",
+      "method": "reported",
+      "status": "review_required",
+      "note": "",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://koalagains.com/stocks/NSE/CIPLA/financial-statement-analysis"
+        },
+        {
+          "source_id": "S2",
+          "url": "https://koalagains.com/stocks/NSE/CIPLA"
+        },
+        {
+          "source_id": "S1",
+          "url": "https://koalagains.com/stocks/NSE/CIPLA/financial-statement-analysis"
+        },
+        {
+          "source_id": "S2",
+          "url": "https://koalagains.com/stocks/NSE/CIPLA"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "operating_margin",
+      "value": 23.29,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "Operating Income / Revenue",
+      "source_id": "S1",
+      "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics"
+        },
+        {
+          "source_id": "S1",
+          "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "ebitda_margin",
+      "value": 24.99,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "EBITDA / Revenue",
+      "source_id": "S1",
+      "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics"
+        },
+        {
+          "source_id": "S1",
+          "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "ebit_margin",
+      "value": 20.09,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "EBIT / Revenue",
+      "source_id": "S1",
+      "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics"
+        },
+        {
+          "source_id": "S1",
+          "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "net_margin",
+      "value": 17.89,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "Net Income / Revenue",
+      "source_id": "S1",
+      "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics"
+        },
+        {
+          "source_id": "S1",
+          "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "pe_ratio",
+      "value": 39.82,
+      "unit": "x",
+      "period": "September 30, 2026",
+      "basis": "trailing P/E",
+      "source_id": "S1",
+      "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics",
+      "method": "reported",
+      "status": "review_required",
+      "note": "",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics"
+        },
+        {
+          "source_id": "S1",
+          "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "revenue",
+      "value": 58462.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "source-reported revenue",
+      "source_id": "S3",
+      "url": "https://www.whalesbook.com/company/announcements/SUNPHARMA",
+      "method": "reported",
+      "status": "review_required",
+      "note": "FY26 inferred from surrounding snippet; review linkage.",
+      "evidence": [
+        {
+          "source_id": "S3",
+          "url": "https://www.whalesbook.com/company/announcements/SUNPHARMA"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://www.whalesbook.com/company/announcements/SUNPHARMA"
+        },
+        {
+          "source_id": "S1",
+          "url": "https://www.thecompanycheck.com/company/sun-pharmaceutical-industries-limited/L24230GJ1993PLC019050"
+        }
+      ]
+    },
+    {
+      "company": "Lupin Limited",
+      "metric": "operating_margin",
+      "value": 23.58,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "Operating Income / Revenue",
+      "source_id": "S2",
+      "url": "https://www.roic.ai/quote/LUPIN.NS/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/LUPIN.NS/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Lupin Limited",
+      "metric": "ebitda_margin",
+      "value": 26.75,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "EBITDA / Revenue",
+      "source_id": "S2",
+      "url": "https://www.roic.ai/quote/LUPIN.NS/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/LUPIN.NS/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Lupin Limited",
+      "metric": "ebit_margin",
+      "value": 21.46,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "EBIT / Revenue",
+      "source_id": "S2",
+      "url": "https://www.roic.ai/quote/LUPIN.NS/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/LUPIN.NS/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Lupin Limited",
+      "metric": "net_margin",
+      "value": 17.07,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "Net Income / Revenue",
+      "source_id": "S2",
+      "url": "https://www.roic.ai/quote/LUPIN.NS/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/LUPIN.NS/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Lupin Limited",
+      "metric": "pe_ratio",
+      "value": 17.82,
+      "unit": "x",
+      "period": "September 30, 2026",
+      "basis": "trailing P/E",
+      "source_id": "S2",
+      "url": "https://www.roic.ai/quote/LUPIN.NS/statistics",
+      "method": "reported",
+      "status": "review_required",
+      "note": "",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/LUPIN.NS/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "metric": "operating_margin",
+      "value": 33.89,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "Operating Income / Revenue",
+      "source_id": "S4",
+      "url": "https://roic.ai/quote/NSE-DIVISLAB/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://roic.ai/quote/NSE-DIVISLAB/statistics"
+        },
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/DIVISLAB.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "metric": "ebitda_margin",
+      "value": 37.49,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "EBITDA / Revenue",
+      "source_id": "S4",
+      "url": "https://roic.ai/quote/NSE-DIVISLAB/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://roic.ai/quote/NSE-DIVISLAB/statistics"
+        },
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/DIVISLAB.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "metric": "ebit_margin",
+      "value": 33.29,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "EBIT / Revenue",
+      "source_id": "S4",
+      "url": "https://roic.ai/quote/NSE-DIVISLAB/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://roic.ai/quote/NSE-DIVISLAB/statistics"
+        },
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/DIVISLAB.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "metric": "net_margin",
+      "value": 27.59,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "Net Income / Revenue",
+      "source_id": "S4",
+      "url": "https://roic.ai/quote/NSE-DIVISLAB/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://roic.ai/quote/NSE-DIVISLAB/statistics"
+        },
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/DIVISLAB.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "metric": "pe_ratio",
+      "value": 73.24,
+      "unit": "x",
+      "period": "September 30, 2026",
+      "basis": "trailing P/E",
+      "source_id": "S2",
+      "url": "https://www.roic.ai/quote/DIVISLAB.BO/statistics",
+      "method": "reported",
+      "status": "review_required",
+      "note": "",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/DIVISLAB.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Biocon Limited",
+      "metric": "revenue",
+      "value": 17269.5,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "source-reported revenue",
+      "source_id": "S2",
+      "url": "https://www.whalesbook.com/company/announcements/BIOCON",
+      "method": "reported",
+      "status": "review_required",
+      "note": "FY26 inferred from surrounding snippet; review linkage.",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.whalesbook.com/company/announcements/BIOCON"
+        }
+      ]
+    },
+    {
+      "company": "Mankind Pharma Limited",
+      "metric": "operating_margin",
+      "value": 20.61,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "Operating Income / Revenue",
+      "source_id": "S3",
+      "url": "https://www.roic.ai/quote/BSE-MANKIND/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S3",
+          "url": "https://www.roic.ai/quote/BSE-MANKIND/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Mankind Pharma Limited",
+      "metric": "ebitda_margin",
+      "value": 25.66,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "EBITDA / Revenue",
+      "source_id": "S3",
+      "url": "https://www.roic.ai/quote/BSE-MANKIND/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S3",
+          "url": "https://www.roic.ai/quote/BSE-MANKIND/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Mankind Pharma Limited",
+      "metric": "ebit_margin",
+      "value": 19.77,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "EBIT / Revenue",
+      "source_id": "S3",
+      "url": "https://www.roic.ai/quote/BSE-MANKIND/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S3",
+          "url": "https://www.roic.ai/quote/BSE-MANKIND/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Mankind Pharma Limited",
+      "metric": "net_margin",
+      "value": 14.58,
+      "unit": "%",
+      "period": "TTM September 30, 2026",
+      "basis": "Net Income / Revenue",
+      "source_id": "S3",
+      "url": "https://www.roic.ai/quote/BSE-MANKIND/statistics",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Currency not explicit; assumed common units within same table.",
+      "evidence": [
+        {
+          "source_id": "S3",
+          "url": "https://www.roic.ai/quote/BSE-MANKIND/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Mankind Pharma Limited",
+      "metric": "pe_ratio",
+      "value": 46.11,
+      "unit": "x",
+      "period": "September 30, 2026",
+      "basis": "trailing P/E",
+      "source_id": "S3",
+      "url": "https://www.roic.ai/quote/BSE-MANKIND/statistics",
+      "method": "reported",
+      "status": "review_required",
+      "note": "",
+      "evidence": [
+        {
+          "source_id": "S3",
+          "url": "https://www.roic.ai/quote/BSE-MANKIND/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "revenue",
+      "value": 13322.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider consolidated table",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "revenue",
+      "value": 11813.0,
+      "unit": "INR crore",
+      "period": "FY2025",
+      "basis": "provider consolidated table",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "revenue",
+      "value": 11583.0,
+      "unit": "INR crore",
+      "period": "FY2024",
+      "basis": "provider consolidated table",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "revenue",
+      "value": 12305.0,
+      "unit": "INR crore",
+      "period": "FY2023",
+      "basis": "provider consolidated table",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "revenue",
+      "value": 10944.0,
+      "unit": "INR crore",
+      "period": "FY2022",
+      "basis": "provider consolidated table",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 2351.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider consolidated table",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 1195.0,
+      "unit": "INR crore",
+      "period": "FY2025",
+      "basis": "provider consolidated table",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 1635.0,
+      "unit": "INR crore",
+      "period": "FY2024",
+      "basis": "provider consolidated table",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 2320.0,
+      "unit": "INR crore",
+      "period": "FY2023",
+      "basis": "provider consolidated table",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 2084.0,
+      "unit": "INR crore",
+      "period": "FY2022",
+      "basis": "provider consolidated table",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "revenue_growth",
+      "value": 12.77,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 17.65,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "revenue_growth",
+      "value": 1.99,
+      "unit": "%",
+      "period": "FY2025",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 10.12,
+      "unit": "%",
+      "period": "FY2025",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "revenue_growth",
+      "value": -5.87,
+      "unit": "%",
+      "period": "FY2024",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 14.12,
+      "unit": "%",
+      "period": "FY2024",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "revenue_growth",
+      "value": 12.44,
+      "unit": "%",
+      "period": "FY2023",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 18.85,
+      "unit": "%",
+      "period": "FY2023",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 19.04,
+      "unit": "%",
+      "period": "FY2022",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S2",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "revenue_growth",
+      "value": 27.48,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "same-source consolidated revenue YoY",
+      "source_id": "S4",
+      "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "ebitda",
+      "value": 4572.4,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider reported FY26",
+      "source_id": "S4",
+      "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "ebitda_margin",
+      "value": 26.92,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "EBITDA / revenue",
+      "source_id": "S4",
+      "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "net_profit",
+      "value": 1362.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider reported FY26",
+      "source_id": "S4",
+      "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "net_margin",
+      "value": 8.02,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "PAT / revenue",
+      "source_id": "S4",
+      "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "anda_filings",
+      "value": 681.0,
+      "unit": "count",
+      "period": "September 30, 2026",
+      "basis": "cumulative regulatory count",
+      "source_id": "S5",
+      "url": "https://www.multibagg.ai/market-pulse/articles/sun-pharma-us-approval-pipeline-ppt-cmwxnxkpl00052sp0bu9cqoqx",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S5",
+          "url": "https://www.multibagg.ai/market-pulse/articles/sun-pharma-us-approval-pipeline-ppt-cmwxnxkpl00052sp0bu9cqoqx"
+        },
+        {
+          "source_id": "S6",
+          "url": "https://www.multibagg.ai/market-pulse/articles/sun-pharma-us-approval-pipeline-ppt-cmwxnxkpl00052sp0bu9cqoqx"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "anda_approvals",
+      "value": 561.0,
+      "unit": "count",
+      "period": "September 30, 2026",
+      "basis": "cumulative regulatory count",
+      "source_id": "S5",
+      "url": "https://www.multibagg.ai/market-pulse/articles/sun-pharma-us-approval-pipeline-ppt-cmwxnxkpl00052sp0bu9cqoqx",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S5",
+          "url": "https://www.multibagg.ai/market-pulse/articles/sun-pharma-us-approval-pipeline-ppt-cmwxnxkpl00052sp0bu9cqoqx"
+        },
+        {
+          "source_id": "S6",
+          "url": "https://www.multibagg.ai/market-pulse/articles/sun-pharma-us-approval-pipeline-ppt-cmwxnxkpl00052sp0bu9cqoqx"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "nda_filings",
+      "value": 70.0,
+      "unit": "count",
+      "period": "September 30, 2026",
+      "basis": "cumulative regulatory count",
+      "source_id": "S5",
+      "url": "https://www.multibagg.ai/market-pulse/articles/sun-pharma-us-approval-pipeline-ppt-cmwxnxkpl00052sp0bu9cqoqx",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S5",
+          "url": "https://www.multibagg.ai/market-pulse/articles/sun-pharma-us-approval-pipeline-ppt-cmwxnxkpl00052sp0bu9cqoqx"
+        },
+        {
+          "source_id": "S6",
+          "url": "https://www.multibagg.ai/market-pulse/articles/sun-pharma-us-approval-pipeline-ppt-cmwxnxkpl00052sp0bu9cqoqx"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "scope_1_emissions",
+      "value": 63388.0,
+      "unit": "tCO2e",
+      "period": "FY2026",
+      "basis": "reported emissions",
+      "source_id": "S9",
+      "url": "https://sunpharma.com/wp-content/uploads/2026/07/Business-Responsibility-and-Sustainability-Report.pdf",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Reporting boundary requires review",
+      "evidence": [
+        {
+          "source_id": "S9",
+          "url": "https://sunpharma.com/wp-content/uploads/2026/07/Business-Responsibility-and-Sustainability-Report.pdf"
+        },
+        {
+          "source_id": "S10",
+          "url": "https://www.bseindia.com/XBRLFILES/BRSRPDFUploadDocument/BRSR_524715_06072026192034.pdf"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "scope_1_emissions",
+      "value": 156242.0,
+      "unit": "tCO2e",
+      "period": "FY2025",
+      "basis": "reported emissions",
+      "source_id": "S9",
+      "url": "https://sunpharma.com/wp-content/uploads/2026/07/Business-Responsibility-and-Sustainability-Report.pdf",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Reporting boundary requires review",
+      "evidence": [
+        {
+          "source_id": "S9",
+          "url": "https://sunpharma.com/wp-content/uploads/2026/07/Business-Responsibility-and-Sustainability-Report.pdf"
+        },
+        {
+          "source_id": "S10",
+          "url": "https://www.bseindia.com/XBRLFILES/BRSRPDFUploadDocument/BRSR_524715_06072026192034.pdf"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "renewable_energy_share",
+      "value": 52.55,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "reported energy share",
+      "source_id": "S11",
+      "url": "https://www.sustainabilityreports.com/sun-pharmaceutical-industries/2026/annual-report",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Check denominator and reporting boundary",
+      "evidence": [
+        {
+          "source_id": "S11",
+          "url": "https://www.sustainabilityreports.com/sun-pharmaceutical-industries/2026/annual-report"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "operating_margin",
+      "value": 17.4,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "provider reported margin",
+      "source_id": "S1",
+      "url": "https://koalagains.com/stocks/NSE/CIPLA/financial-statement-analysis",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://koalagains.com/stocks/NSE/CIPLA/financial-statement-analysis"
+        },
+        {
+          "source_id": "S2",
+          "url": "https://koalagains.com/stocks/NSE/CIPLA"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "net_margin",
+      "value": 13.94,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "provider reported margin",
+      "source_id": "S1",
+      "url": "https://koalagains.com/stocks/NSE/CIPLA/financial-statement-analysis",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://koalagains.com/stocks/NSE/CIPLA/financial-statement-analysis"
+        },
+        {
+          "source_id": "S2",
+          "url": "https://koalagains.com/stocks/NSE/CIPLA"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "revenue",
+      "value": 27548.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "revenue",
+      "value": 25774.0,
+      "unit": "INR crore",
+      "period": "FY2025",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "revenue",
+      "value": 22753.0,
+      "unit": "INR crore",
+      "period": "FY2024",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "revenue",
+      "value": 21763.0,
+      "unit": "INR crore",
+      "period": "FY2023",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "revenue",
+      "value": 19160.0,
+      "unit": "INR crore",
+      "period": "FY2022",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 7123.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 6291.0,
+      "unit": "INR crore",
+      "period": "FY2025",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 4990.0,
+      "unit": "INR crore",
+      "period": "FY2024",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 4512.0,
+      "unit": "INR crore",
+      "period": "FY2023",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 4249.0,
+      "unit": "INR crore",
+      "period": "FY2022",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "revenue_growth",
+      "value": 6.88,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 25.86,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "revenue_growth",
+      "value": 13.28,
+      "unit": "%",
+      "period": "FY2025",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 24.41,
+      "unit": "%",
+      "period": "FY2025",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "revenue_growth",
+      "value": 4.55,
+      "unit": "%",
+      "period": "FY2024",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 21.93,
+      "unit": "%",
+      "period": "FY2024",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "revenue_growth",
+      "value": 13.59,
+      "unit": "%",
+      "period": "FY2023",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 20.73,
+      "unit": "%",
+      "period": "FY2023",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Cipla Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 22.18,
+      "unit": "%",
+      "period": "FY2022",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "revenue",
+      "value": 58462.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "revenue",
+      "value": 52578.0,
+      "unit": "INR crore",
+      "period": "FY2025",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "revenue",
+      "value": 48497.0,
+      "unit": "INR crore",
+      "period": "FY2024",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "revenue",
+      "value": 43886.0,
+      "unit": "INR crore",
+      "period": "FY2023",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "revenue",
+      "value": 38654.0,
+      "unit": "INR crore",
+      "period": "FY2022",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 16491.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 15086.0,
+      "unit": "INR crore",
+      "period": "FY2025",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 12749.0,
+      "unit": "INR crore",
+      "period": "FY2024",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 11588.0,
+      "unit": "INR crore",
+      "period": "FY2023",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 9882.0,
+      "unit": "INR crore",
+      "period": "FY2022",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "depreciation",
+      "value": 2938.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "depreciation",
+      "value": 2575.0,
+      "unit": "INR crore",
+      "period": "FY2025",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "depreciation",
+      "value": 2557.0,
+      "unit": "INR crore",
+      "period": "FY2024",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "depreciation",
+      "value": 2529.0,
+      "unit": "INR crore",
+      "period": "FY2023",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "depreciation",
+      "value": 2144.0,
+      "unit": "INR crore",
+      "period": "FY2022",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "net_profit_attributable",
+      "value": 11479.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "net_profit_attributable",
+      "value": 10929.0,
+      "unit": "INR crore",
+      "period": "FY2025",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "net_profit_attributable",
+      "value": 9576.0,
+      "unit": "INR crore",
+      "period": "FY2024",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "net_profit_attributable",
+      "value": 8474.0,
+      "unit": "INR crore",
+      "period": "FY2023",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "net_profit_attributable",
+      "value": 3273.0,
+      "unit": "INR crore",
+      "period": "FY2022",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "revenue_growth",
+      "value": 11.19,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 28.21,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "net_margin_attributable",
+      "value": 19.63,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "net_profit_attributable / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "revenue_growth",
+      "value": 8.41,
+      "unit": "%",
+      "period": "FY2025",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 28.69,
+      "unit": "%",
+      "period": "FY2025",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "net_margin_attributable",
+      "value": 20.79,
+      "unit": "%",
+      "period": "FY2025",
+      "basis": "net_profit_attributable / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "revenue_growth",
+      "value": 10.51,
+      "unit": "%",
+      "period": "FY2024",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 26.29,
+      "unit": "%",
+      "period": "FY2024",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "net_margin_attributable",
+      "value": 19.75,
+      "unit": "%",
+      "period": "FY2024",
+      "basis": "net_profit_attributable / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "revenue_growth",
+      "value": 13.54,
+      "unit": "%",
+      "period": "FY2023",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 26.4,
+      "unit": "%",
+      "period": "FY2023",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "net_margin_attributable",
+      "value": 19.31,
+      "unit": "%",
+      "period": "FY2023",
+      "basis": "net_profit_attributable / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 25.57,
+      "unit": "%",
+      "period": "FY2022",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "net_margin_attributable",
+      "value": 8.47,
+      "unit": "%",
+      "period": "FY2022",
+      "basis": "net_profit_attributable / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "revenue",
+      "value": 13980.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "revenue",
+      "value": 11516.0,
+      "unit": "INR crore",
+      "period": "FY2025",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "revenue",
+      "value": 10728.0,
+      "unit": "INR crore",
+      "period": "FY2024",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "revenue",
+      "value": 9620.0,
+      "unit": "INR crore",
+      "period": "FY2023",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "revenue",
+      "value": 8508.0,
+      "unit": "INR crore",
+      "period": "FY2022",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 4373.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 3704.0,
+      "unit": "INR crore",
+      "period": "FY2025",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 3364.0,
+      "unit": "INR crore",
+      "period": "FY2024",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 2824.0,
+      "unit": "INR crore",
+      "period": "FY2023",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 2431.0,
+      "unit": "INR crore",
+      "period": "FY2022",
+      "basis": "provider consolidated table",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "revenue_growth",
+      "value": 21.4,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 31.28,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "revenue_growth",
+      "value": 7.35,
+      "unit": "%",
+      "period": "FY2025",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 32.16,
+      "unit": "%",
+      "period": "FY2025",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "revenue_growth",
+      "value": 11.52,
+      "unit": "%",
+      "period": "FY2024",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 31.36,
+      "unit": "%",
+      "period": "FY2024",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "revenue_growth",
+      "value": 13.07,
+      "unit": "%",
+      "period": "FY2023",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 29.36,
+      "unit": "%",
+      "period": "FY2023",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 28.57,
+      "unit": "%",
+      "period": "FY2022",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "revenue",
+      "value": 23242.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider consolidated table",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "revenue",
+      "value": 19547.0,
+      "unit": "INR crore",
+      "period": "FY2025",
+      "basis": "provider consolidated table",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "revenue",
+      "value": 17237.0,
+      "unit": "INR crore",
+      "period": "FY2024",
+      "basis": "provider consolidated table",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "revenue",
+      "value": 15110.0,
+      "unit": "INR crore",
+      "period": "FY2023",
+      "basis": "provider consolidated table",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "revenue",
+      "value": 14404.0,
+      "unit": "INR crore",
+      "period": "FY2022",
+      "basis": "provider consolidated table",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 6894.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "provider consolidated table",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 5299.0,
+      "unit": "INR crore",
+      "period": "FY2025",
+      "basis": "provider consolidated table",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 3572.0,
+      "unit": "INR crore",
+      "period": "FY2024",
+      "basis": "provider consolidated table",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 3175.0,
+      "unit": "INR crore",
+      "period": "FY2023",
+      "basis": "provider consolidated table",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 3385.0,
+      "unit": "INR crore",
+      "period": "FY2022",
+      "basis": "provider consolidated table",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "revenue_growth",
+      "value": 18.9,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 29.66,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "revenue_growth",
+      "value": 13.4,
+      "unit": "%",
+      "period": "FY2025",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 27.11,
+      "unit": "%",
+      "period": "FY2025",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "revenue_growth",
+      "value": 14.08,
+      "unit": "%",
+      "period": "FY2024",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 20.72,
+      "unit": "%",
+      "period": "FY2024",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "revenue_growth",
+      "value": 4.9,
+      "unit": "%",
+      "period": "FY2023",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 21.01,
+      "unit": "%",
+      "period": "FY2023",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 23.5,
+      "unit": "%",
+      "period": "FY2022",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "revenue",
+      "value": 14253.0,
+      "unit": "INR crore",
+      "period": "FY2021",
+      "basis": "provider consolidated table",
+      "source_id": "S3",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_profit_excl_oi",
+      "value": 2780.0,
+      "unit": "INR crore",
+      "period": "FY2021",
+      "basis": "provider consolidated table",
+      "source_id": "S3",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "revenue_growth",
+      "value": 1.06,
+      "unit": "%",
+      "period": "FY2022",
+      "basis": "provider consolidated table YoY",
+      "source_id": "S3",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_margin_excl_oi",
+      "value": 19.5,
+      "unit": "%",
+      "period": "FY2021",
+      "basis": "operating_profit_excl_oi / revenue (provider table)",
+      "source_id": "S3",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "calculated",
+      "status": "review_required",
+      "note": "Source excerpt only; review required",
+      "evidence": [
+        {
+          "source_id": "S3",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "revenue",
+      "value": 16982.5,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S4",
+      "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: ₹169,825 million (consolidated basis, FY2026)",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "pe_ratio",
+      "value": 39.82,
+      "unit": "x",
+      "period": "2026-09-30",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S1",
+      "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 39.82 trailing basis as of September 30, 2026 [S1].",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Dr. Reddy's Laboratories Limited",
+      "metric": "revenue",
+      "value": 33593.3,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S1",
+      "url": "https://koalagains.com/stocks/NSE/DRREDDY",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: ₹335,933 million (consolidated basis, FY 2026)",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://koalagains.com/stocks/NSE/DRREDDY"
+        }
+      ]
+    },
+    {
+      "company": "Dr. Reddy's Laboratories Limited",
+      "metric": "operating_margin",
+      "value": 14.66,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S1",
+      "url": "https://koalagains.com/stocks/NSE/DRREDDY",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 14.66% (consolidated basis, FY 2026)",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://koalagains.com/stocks/NSE/DRREDDY"
+        }
+      ]
+    },
+    {
+      "company": "Lupin Limited",
+      "metric": "revenue",
+      "value": 27958.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S1",
+      "url": "https://mool.ai/research/nse/lupin",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: ₹27,958 crore (consolidated) for FY26 [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://mool.ai/research/nse/lupin"
+        }
+      ]
+    },
+    {
+      "company": "Lupin Limited",
+      "metric": "pe_ratio",
+      "value": 17.82,
+      "unit": "x",
+      "period": "2026-09-30",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S2",
+      "url": "https://www.roic.ai/quote/LUPIN.NS/statistics",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 17.82 (trailing basis as of September 30, 2026) [S2]",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/LUPIN.NS/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "metric": "revenue",
+      "value": 10560.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S1",
+      "url": "https://www.stockmetric.net/nse/divislab-annual-report-analysis",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: ₹105.60B consolidated for fiscal year 2026",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.stockmetric.net/nse/divislab-annual-report-analysis"
+        }
+      ]
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "metric": "operating_margin",
+      "value": 28.2,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S4",
+      "url": "https://www.alphave.in/financials/divi-s-laboratories",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 28.2% for FY 2026 on a consolidated basis",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.alphave.in/financials/divi-s-laboratories"
+        }
+      ]
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "metric": "pe_ratio",
+      "value": 73.24,
+      "unit": "x",
+      "period": "2026-09-30",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S2",
+      "url": "https://www.roic.ai/quote/DIVISLAB.BO/statistics",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 73.24 (trailing basis as of September 30, 2026)",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/DIVISLAB.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "operating_margin",
+      "value": 31.28,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 31.28% (consolidated operating margin excluding other income) for the year-ending March 2026 [S4]",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Aurobindo Pharma Limited",
+      "metric": "revenue",
+      "value": 33653.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: operating revenue",
+      "source_id": "S2",
+      "url": "https://www.whalesbook.com/company/announcements/AUROPHARMA",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: Consolidated revenue from operations of ₹33,653 crore for FY26 [S2]",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.whalesbook.com/company/announcements/AUROPHARMA"
+        }
+      ]
+    },
+    {
+      "company": "Aurobindo Pharma Limited",
+      "metric": "operating_margin",
+      "value": 15.1,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S1",
+      "url": "https://www.alphave.in/financials/aurobindo-pharma",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 15.1% for FY26 [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.alphave.in/financials/aurobindo-pharma"
+        }
+      ]
+    },
+    {
+      "company": "Aurobindo Pharma Limited",
+      "metric": "pe_ratio",
+      "value": 26.0,
+      "unit": "x",
+      "period": "2026-11-19",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S1",
+      "url": "https://www.alphave.in/financials/aurobindo-pharma",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 26.0 on the last four quarters' profit at the 19 November 2026 close [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.alphave.in/financials/aurobindo-pharma"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "revenue",
+      "value": 27148.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S2",
+      "url": "https://mool.ai/research/nse/zyduslife",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: Consolidated revenue of ₹27,148 crore for fiscal period FY26 [S2]",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://mool.ai/research/nse/zyduslife"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_margin",
+      "value": 21.46,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S4",
+      "url": "https://koalagains.com/stocks/NSE/ZYDUSLIFE",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 21.46% operating margin for FY 2026 [S4]",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://koalagains.com/stocks/NSE/ZYDUSLIFE"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "pe_ratio",
+      "value": 27.6,
+      "unit": "x",
+      "period": "2026-10-31",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 27.6 (Trailing Twelve Months, TTM, as of October 31, 2026) [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Biocon Limited",
+      "metric": "revenue",
+      "value": 16927.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: operating revenue",
+      "source_id": "S2",
+      "url": "https://www.whalesbook.com/company/announcements/BIOCON",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: Consolidated operating revenue of INR 16,927 crore (or consolidated total income of INR 17,270 crore / INR 1,726,950 lakh) for FY 2026",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.whalesbook.com/company/announcements/BIOCON"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://ticker.finology.in/company/BIOCON"
+        }
+      ]
+    },
+    {
+      "company": "Alkem Laboratories Limited",
+      "metric": "revenue",
+      "value": 14710.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S1",
+      "url": "https://simplywall.st/stocks/in/pharmaceuticals-biotech/nse-alkem/alkem-laboratories-shares/past",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: INR 147.1 billion (consolidated basis, FY 2026) [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://simplywall.st/stocks/in/pharmaceuticals-biotech/nse-alkem/alkem-laboratories-shares/past"
+        }
+      ]
+    },
+    {
+      "company": "Alkem Laboratories Limited",
+      "metric": "operating_margin",
+      "value": 17.68,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S4",
+      "url": "https://koalagains.com/stocks/NSE/ALKEM/past-performance",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 17.68% (FY 2026 consolidated basis) [S4]",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://koalagains.com/stocks/NSE/ALKEM/past-performance"
+        }
+      ]
+    },
+    {
+      "company": "Alkem Laboratories Limited",
+      "metric": "pe_ratio",
+      "value": 28.3,
+      "unit": "x",
+      "period": "2026-11-26",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S17",
+      "url": "https://blinkx.in/insights/pe/alkem-laboratories-ltd-pe-ratio",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 28.3x (trailing basis as of 26 Nov 2026) [S17]",
+      "evidence": [
+        {
+          "source_id": "S17",
+          "url": "https://blinkx.in/insights/pe/alkem-laboratories-ltd-pe-ratio"
+        }
+      ]
+    },
+    {
+      "company": "Mankind Pharma Limited",
+      "metric": "revenue",
+      "value": 14278.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S1",
+      "url": "https://www.alphave.in/financials/mankind-pharma",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: ₹14,278 crore (Consolidated, FY26) [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.alphave.in/financials/mankind-pharma"
+        }
+      ]
+    },
+    {
+      "company": "Mankind Pharma Limited",
+      "metric": "operating_margin",
+      "value": 19.1,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S1",
+      "url": "https://www.alphave.in/financials/mankind-pharma",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 19.1% (Consolidated, FY26) [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.alphave.in/financials/mankind-pharma"
+        }
+      ]
+    },
+    {
+      "company": "Mankind Pharma Limited",
+      "metric": "pe_ratio",
+      "value": 44.6,
+      "unit": "x",
+      "period": "2026-10-23",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S1",
+      "url": "https://www.alphave.in/financials/mankind-pharma",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 44.6 (trailing on the last four quarters' profit, as of 23 October 2026) [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.alphave.in/financials/mankind-pharma"
+        }
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "company": "Divi's Laboratories Limited",
+      "issue": "missing V1/V2 field: regulatory_approvals"
+    },
+    {
+      "company": "Biocon Limited",
+      "issue": "missing V1/V2 field: operating_margin"
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "issue": "Mixed financial periods; do not benchmark as one snapshot."
+    }
+  ],
+  "historical_flags": [
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "issue": "missing V1/V2 field: operating_margin"
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "issue": "missing V1/V2 field: pe_ratio"
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "issue": "missing V1/V2 field: esg_highlights"
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "issue": "missing V1/V2 field: executive_summary"
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "issue": "missing V1/V2 field: operating_margin"
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "issue": "missing V1/V2 field: pe_ratio"
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "issue": "missing V1/V2 field: rd_focus"
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "issue": "missing V1/V2 field: revenue"
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "issue": "missing V1/V2 field: therapeutic_areas"
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "issue": "missing V1/V2 field: ticker"
+    }
+  ],
+  "recovered": [
+    {
+      "company": "Glenmark Pharmaceuticals Limited",
+      "metric": "revenue",
+      "value": 16982.5,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S4",
+      "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: ₹169,825 million (consolidated basis, FY2026)",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196"
+        }
+      ]
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "metric": "pe_ratio",
+      "value": 39.82,
+      "unit": "x",
+      "period": "2026-09-30",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S1",
+      "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 39.82 trailing basis as of September 30, 2026 [S1].",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Dr. Reddy's Laboratories Limited",
+      "metric": "revenue",
+      "value": 33593.3,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S1",
+      "url": "https://koalagains.com/stocks/NSE/DRREDDY",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: ₹335,933 million (consolidated basis, FY 2026)",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://koalagains.com/stocks/NSE/DRREDDY"
+        }
+      ]
+    },
+    {
+      "company": "Dr. Reddy's Laboratories Limited",
+      "metric": "operating_margin",
+      "value": 14.66,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S1",
+      "url": "https://koalagains.com/stocks/NSE/DRREDDY",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 14.66% (consolidated basis, FY 2026)",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://koalagains.com/stocks/NSE/DRREDDY"
+        }
+      ]
+    },
+    {
+      "company": "Lupin Limited",
+      "metric": "revenue",
+      "value": 27958.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S1",
+      "url": "https://mool.ai/research/nse/lupin",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: ₹27,958 crore (consolidated) for FY26 [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://mool.ai/research/nse/lupin"
+        }
+      ]
+    },
+    {
+      "company": "Lupin Limited",
+      "metric": "pe_ratio",
+      "value": 17.82,
+      "unit": "x",
+      "period": "2026-09-30",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S2",
+      "url": "https://www.roic.ai/quote/LUPIN.NS/statistics",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 17.82 (trailing basis as of September 30, 2026) [S2]",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/LUPIN.NS/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "metric": "revenue",
+      "value": 10560.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S1",
+      "url": "https://www.stockmetric.net/nse/divislab-annual-report-analysis",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: ₹105.60B consolidated for fiscal year 2026",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.stockmetric.net/nse/divislab-annual-report-analysis"
+        }
+      ]
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "metric": "operating_margin",
+      "value": 28.2,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S4",
+      "url": "https://www.alphave.in/financials/divi-s-laboratories",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 28.2% for FY 2026 on a consolidated basis",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://www.alphave.in/financials/divi-s-laboratories"
+        }
+      ]
+    },
+    {
+      "company": "Divi's Laboratories Limited",
+      "metric": "pe_ratio",
+      "value": 73.24,
+      "unit": "x",
+      "period": "2026-09-30",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S2",
+      "url": "https://www.roic.ai/quote/DIVISLAB.BO/statistics",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 73.24 (trailing basis as of September 30, 2026)",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.roic.ai/quote/DIVISLAB.BO/statistics"
+        }
+      ]
+    },
+    {
+      "company": "Torrent Pharmaceuticals Limited",
+      "metric": "operating_margin",
+      "value": 31.28,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S4",
+      "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 31.28% (consolidated operating margin excluding other income) for the year-ending March 2026 [S4]",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Aurobindo Pharma Limited",
+      "metric": "revenue",
+      "value": 33653.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: operating revenue",
+      "source_id": "S2",
+      "url": "https://www.whalesbook.com/company/announcements/AUROPHARMA",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: Consolidated revenue from operations of ₹33,653 crore for FY26 [S2]",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.whalesbook.com/company/announcements/AUROPHARMA"
+        }
+      ]
+    },
+    {
+      "company": "Aurobindo Pharma Limited",
+      "metric": "operating_margin",
+      "value": 15.1,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S1",
+      "url": "https://www.alphave.in/financials/aurobindo-pharma",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 15.1% for FY26 [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.alphave.in/financials/aurobindo-pharma"
+        }
+      ]
+    },
+    {
+      "company": "Aurobindo Pharma Limited",
+      "metric": "pe_ratio",
+      "value": 26.0,
+      "unit": "x",
+      "period": "2026-11-19",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S1",
+      "url": "https://www.alphave.in/financials/aurobindo-pharma",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 26.0 on the last four quarters' profit at the 19 November 2026 close [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.alphave.in/financials/aurobindo-pharma"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "revenue",
+      "value": 27148.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S2",
+      "url": "https://mool.ai/research/nse/zyduslife",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: Consolidated revenue of ₹27,148 crore for fiscal period FY26 [S2]",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://mool.ai/research/nse/zyduslife"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "operating_margin",
+      "value": 21.46,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S4",
+      "url": "https://koalagains.com/stocks/NSE/ZYDUSLIFE",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 21.46% operating margin for FY 2026 [S4]",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://koalagains.com/stocks/NSE/ZYDUSLIFE"
+        }
+      ]
+    },
+    {
+      "company": "Zydus Lifesciences Limited",
+      "metric": "pe_ratio",
+      "value": 27.6,
+      "unit": "x",
+      "period": "2026-10-31",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S1",
+      "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 27.6 (Trailing Twelve Months, TTM, as of October 31, 2026) [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD"
+        }
+      ]
+    },
+    {
+      "company": "Biocon Limited",
+      "metric": "revenue",
+      "value": 16927.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: operating revenue",
+      "source_id": "S2",
+      "url": "https://www.whalesbook.com/company/announcements/BIOCON",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: Consolidated operating revenue of INR 16,927 crore (or consolidated total income of INR 17,270 crore / INR 1,726,950 lakh) for FY 2026",
+      "evidence": [
+        {
+          "source_id": "S2",
+          "url": "https://www.whalesbook.com/company/announcements/BIOCON"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://ticker.finology.in/company/BIOCON"
+        }
+      ]
+    },
+    {
+      "company": "Alkem Laboratories Limited",
+      "metric": "revenue",
+      "value": 14710.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S1",
+      "url": "https://simplywall.st/stocks/in/pharmaceuticals-biotech/nse-alkem/alkem-laboratories-shares/past",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: INR 147.1 billion (consolidated basis, FY 2026) [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://simplywall.st/stocks/in/pharmaceuticals-biotech/nse-alkem/alkem-laboratories-shares/past"
+        }
+      ]
+    },
+    {
+      "company": "Alkem Laboratories Limited",
+      "metric": "operating_margin",
+      "value": 17.68,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S4",
+      "url": "https://koalagains.com/stocks/NSE/ALKEM/past-performance",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 17.68% (FY 2026 consolidated basis) [S4]",
+      "evidence": [
+        {
+          "source_id": "S4",
+          "url": "https://koalagains.com/stocks/NSE/ALKEM/past-performance"
+        }
+      ]
+    },
+    {
+      "company": "Alkem Laboratories Limited",
+      "metric": "pe_ratio",
+      "value": 28.3,
+      "unit": "x",
+      "period": "2026-11-26",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S17",
+      "url": "https://blinkx.in/insights/pe/alkem-laboratories-ltd-pe-ratio",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 28.3x (trailing basis as of 26 Nov 2026) [S17]",
+      "evidence": [
+        {
+          "source_id": "S17",
+          "url": "https://blinkx.in/insights/pe/alkem-laboratories-ltd-pe-ratio"
+        }
+      ]
+    },
+    {
+      "company": "Mankind Pharma Limited",
+      "metric": "revenue",
+      "value": 14278.0,
+      "unit": "INR crore",
+      "period": "FY2026",
+      "basis": "structured field: reported revenue",
+      "source_id": "S1",
+      "url": "https://www.alphave.in/financials/mankind-pharma",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: ₹14,278 crore (Consolidated, FY26) [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.alphave.in/financials/mankind-pharma"
+        }
+      ]
+    },
+    {
+      "company": "Mankind Pharma Limited",
+      "metric": "operating_margin",
+      "value": 19.1,
+      "unit": "%",
+      "period": "FY2026",
+      "basis": "structured field: operating_margin",
+      "source_id": "S1",
+      "url": "https://www.alphave.in/financials/mankind-pharma",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 19.1% (Consolidated, FY26) [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.alphave.in/financials/mankind-pharma"
+        }
+      ]
+    },
+    {
+      "company": "Mankind Pharma Limited",
+      "metric": "pe_ratio",
+      "value": 44.6,
+      "unit": "x",
+      "period": "2026-10-23",
+      "basis": "structured field: pe_ratio",
+      "source_id": "S1",
+      "url": "https://www.alphave.in/financials/mankind-pharma",
+      "method": "reported",
+      "status": "review_required",
+      "note": "Recovered from AI structured field; cited evidence and definition require verification. Original field: 44.6 (trailing on the last four quarters' profit, as of 23 October 2026) [S1]",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "url": "https://www.alphave.in/financials/mankind-pharma"
+        }
+      ]
+    }
+  ],
+  "missing_companies": []
+}

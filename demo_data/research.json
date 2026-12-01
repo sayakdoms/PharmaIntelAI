@@ -1,0 +1,2552 @@
+[
+  {
+    "company": "Glenmark Pharmaceuticals Limited",
+    "status": "review_required",
+    "retrieved_at_utc": "2026-11-29T18:26:22.622328+00:00",
+    "fields": {
+      "ticker": {
+        "value": "NSE: GLENMARK",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      "therapeutic_areas": {
+        "value": "Dermatology, Respiratory, Oncology, Cardiology, Diabetic, Gynecology, Gastroenterology, Anti-infective",
+        "source_ids": [
+          "S13",
+          "S16"
+        ]
+      },
+      "rd_focus": {
+        "value": "Innovative portfolio concentrated across respiratory, dermatology, and oncology",
+        "source_ids": [
+          "S14",
+          "S15"
+        ]
+      },
+      "regulatory_approvals": {
+        "value": "USFDA approval of Fluticasone Propionate Inhalation Aerosol USP (44 mcg per actuation) granted to Glenmark Specialty SA on August 18, 2026",
+        "source_ids": [
+          "S5",
+          "S6"
+        ]
+      },
+      "esg_highlights": {
+        "value": "In reporting year FY2026, Scope 1 emissions were 13,407 tCO2e and Scope 2 emissions were 77,331 tCO2e, representing a >3% reduction in total Scope 1 and Scope 2 GHG emissions from FY2025; renewable energy share reached 17% (up from 6.8% in FY2025); company is 2.32x water positive; 100% of sites in India are zero waste to landfill",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      "revenue": {
+        "value": "₹169,825 million (consolidated basis, FY2026)",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      "operating_margin": {
+        "value": "EBITDA margin of 26.9% for FY2026 (Note: operating profit margin was 17.65% for consolidated operations ending Mar 2026)",
+        "source_ids": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      "pe_ratio": {
+        "value": "51.96 (Trailing PE as of 2026, Stock Analysis)",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      "executive_summary": {
+        "value": "Glenmark Pharmaceuticals Limited reported consolidated revenue of ₹169,825 million for FY2026, representing a 27.5% year-on-year increase, driven by strong operational performance and strategic portfolio expansion [S4]. The company maintains core R&D and commercial focus on respiratory, dermatology, and oncology therapeutic areas [S14, S15], highlighted by a landmark licensing agreement with AbbVie for ISB 2001 [S3, S16] and multiple regulatory milestones such as USFDA approvals for respiratory products [S5, S6]. ESG metrics show ongoing emissions reductions, increased renewable energy adoption, and zero waste-to-landfill status across all Indian sites in FY2026 [S9].",
+        "source_ids": [
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S9",
+          "S14",
+          "S15",
+          "S16"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://stockanalysis.com/quote/nse/GLENMARK",
+        "title": "Glenmark Pharmaceuticals (NSE:GLENMARK) Stock Price, Chart & News"
+      },
+      {
+        "id": "S2",
+        "url": "https://smart-investing.in/mainFinancials.php?Company=GLENMARK+PHARMACEUTICALS+LTD",
+        "title": "[BOM: 532296|NSE : GLENMARK] GLENMARK PHARMACEUTICALS Financial Statement Analysis-Nov 29,2026"
+      },
+      {
+        "id": "S3",
+        "url": "https://www.facebook.com/BusinessToday/videos/glenmark-pharmaceuticals-reported-fy26-consolidated-revenue-of-16983-crore-up-27/2226506704844943",
+        "title": "Business Today on Facebook: \"Glenmark Pharmaceuticals reported FY26 consolidated revenue of ₹16,983 crore, up 27.5% year-on-year,…\""
+      },
+      {
+        "id": "S4",
+        "url": "https://scanx.trade/stock-market-news/companies/glenmark-pharmaceuticals-q4-results-net-profit-jumps-to-3b-rupees-revenue-climbs-to-37-6b-rupees/41626196",
+        "title": "Glenmark Pharma FY26 PAT Rises 30.1% to ₹13,620 Million; Q4 EBITDA Jumps to ₹9.4b"
+      },
+      {
+        "id": "S5",
+        "url": "https://pharmaroz.com/company/glenmark",
+        "title": "Glenmark Pharmaceuticals USFDA Status — Inspections, Form 483, OAI & Warning Letters | PharmaRoz"
+      },
+      {
+        "id": "S6",
+        "url": "https://www.prnewswire.com/news-releases/glenmark-specialty-sa-receives-us-fda-approval-for-fluticasone-propionate-inhalation-aerosol-usp-44-mcg-per-actuation-with-180-day-competitive-generic-therapy-exclusivity-302703773.html",
+        "title": "Glenmark Specialty SA Receives U.S. FDA Approval for Fluticasone Propionate Inhalation Aerosol USP, 44 mcg per actuation, with 180-Day Competitive Generic Therapy Exclusivity"
+      },
+      {
+        "id": "S7",
+        "url": "https://www.sharekhan.com/stock/glenmark-pharmaceuticals-ltd/overview",
+        "title": "Glenmark Pharmaceuticals Ltd,Price Rs. 2834.00 (3.32%) | on Fri 27/11/2026,16:1:0 | Mirae Asset Sharekhan"
+      },
+      {
+        "id": "S8",
+        "url": "https://www.sharekhan.com/stock/glenmark-pharmaceuticals-ltd",
+        "title": "Glenmark Pharmaceuticals Ltd,Price Rs. 2592.85 (4.32%) | on Fri 6/11/2026,16:1:0 | Mirae Asset Sharekhan"
+      },
+      {
+        "id": "S9",
+        "url": "https://glenmark.b-cdn.net/gpl_pdfs/investors/reports_presentations/Annual%20Report%202025-26%20%28Low%20Version%29.pdf",
+        "title": "Redefining the Future"
+      },
+      {
+        "id": "S10",
+        "url": "https://tnfd.global/wp-content/uploads/2025/03/TNFD-Report-of-Glenmark-Pharmaceuticals-Ltd.pdf",
+        "title": "TNFD-Report-of-Glenmark-Pharmaceuticals- ..."
+      },
+      {
+        "id": "S11",
+        "url": "https://glenmarkpharma.com/gpl_pdfs/responsibility/TNFD_Report_2025.pdf",
+        "title": "https://glenmarkpharma.com/gpl_pdfs/responsibility/TNFD_Report_2025.pdf"
+      },
+      {
+        "id": "S12",
+        "url": "https://glenmark.b-cdn.net/gpl_pdfs/responsibility/TNFD_Report_2025.pdf",
+        "title": "https://glenmark.b-cdn.net/gpl_pdfs/responsibility/TNFD_Report_2025.pdf"
+      },
+      {
+        "id": "S13",
+        "url": "https://marketcapwatch.com/company/nse-glenmark-marketcap",
+        "title": "Glenmark Pharmaceuticals Limited Market Cap (NSE-GLENMARK) & Global Rank"
+      },
+      {
+        "id": "S14",
+        "url": "https://tracxn.com/d/companies/glenmarkpharmaceuticals/__0UfiuoIC7a7Wzw8LgCsETHRWywhKgBEnXrjypJQvLg4",
+        "title": "Glenmark Pharmaceuticals - 2026 Company Profile, Team, Funding, Competitors & Financials - Tracxn"
+      },
+      {
+        "id": "S15",
+        "url": "https://nsearchives.nseindia.com/corporate/GLENMARK_09062026165228_BSE_NSE_InvestorDay.pdf",
+        "title": "https://nsearchives.nseindia.com/corporate/GLENMARK_09062026165228_BSE_NSE_InvestorDay.pdf"
+      },
+      {
+        "id": "S16",
+        "url": "https://grokipedia.com/page/Glenmark_Pharmaceuticals",
+        "title": "Glenmark Pharmaceuticals — Grokipedia"
+      }
+    ],
+    "warnings": [],
+    "coverage": 9
+  },
+  {
+    "company": "Sun Pharmaceutical Industries Limited",
+    "status": "review_required",
+    "retrieved_at_utc": "2026-11-30T19:23:42.863164+00:00",
+    "fields": {
+      "ticker": {
+        "value": "SUNPHARMA.BO [S1]",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "therapeutic_areas": {
+        "value": "Psychiatry, anti-infectives, neurology, cardiology, orthopaedic, diabetology, gastroenterology, ophthalmology, nephrology, urology, dermatology, gynaecology, respiratory, oncology, dental and nutritionals [S12, S13].",
+        "source_ids": [
+          "S12",
+          "S13"
+        ],
+        "review_flags": []
+      },
+      "rd_focus": {
+        "value": "Innovative medicines R&D including dermatology, ophthalmology, and oncology [S5, S12].",
+        "source_ids": [
+          "S5",
+          "S12"
+        ],
+        "review_flags": []
+      },
+      "regulatory_approvals": {
+        "value": "Ilumya approved in the US for psoriatic arthritis (clinical stage/pipeline status cited in Q2FY27) [S5].",
+        "source_ids": [
+          "S5"
+        ],
+        "review_flags": []
+      },
+      "esg_highlights": {
+        "value": "Aiming for a 35% reduction in absolute Scope 1 and Scope 2 carbon emissions by 2030 compared to the baseline year 2020; achieved a 21% reduction in absolute carbon emissions (Scope 1 and Scope 2) compared to baseline year 2020 (reported in sustainability disclosures) [S8, S10].",
+        "source_ids": [
+          "S8",
+          "S10"
+        ],
+        "review_flags": []
+      },
+      "revenue": {
+        "value": "₹58,462 Crore consolidated for FY26 [S3, S4].",
+        "source_ids": [
+          "S3",
+          "S4"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "operating_margin": {
+        "value": "23.29 over the twelve months ended September 30, 2026 [S1].",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "pe_ratio": {
+        "value": "39.82 trailing basis as of September 30, 2026 [S1].",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "executive_summary": {
+        "value": "Sun Pharmaceutical Industries Limited demonstrates solid financial growth with FY26 consolidated revenue reaching ₹58,462 Crore [S3, S4]. The company maintains a broad therapeutic portfolio spanning neurology, cardiology, oncology, and dermatology, alongside a growing focus on innovative specialty medicines [S3, S12, S13]. R&D efforts continue to prioritize specialty pipelines, supported by active regulatory filings globally [S5, S6]. ESG commitments include clear carbon and waste reduction targets anchored to a 2020 baseline [S8, S10].",
+        "source_ids": [
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S8",
+          "S10",
+          "S12",
+          "S13"
+        ],
+        "review_flags": []
+      }
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://www.roic.ai/quote/SUNPHARMA.BO/statistics",
+        "title": "Sun Pharmaceutical Industries Limited Statistics — SUNPHARMA Key Data & Ratios | Roic AI",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S2",
+        "url": "https://www.stockfin.ai/deep-analysis/SUNPHARMA-july-2026",
+        "title": "Sun Pharmaceutical Industries Ltd (SUNPHARMA) — Stock Analysis November 2026 | StockFin.ai",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S3",
+        "url": "https://www.whalesbook.com/company/announcements/SUNPHARMA",
+        "title": "Sun Pharmaceutical Industries Limited Announcements | Whalesbook",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S4",
+        "url": "https://www.smart-investing.in/mainFinancials.php?Company=SUN+PHARMACEUTICAL+INDUSTRIES+LTD",
+        "title": "[BOM: 524715|NSE : SUNPHARMA] SUN PHARMACEUTICAL INDUSTRIES Financial Statement Analysis-Nov 13,2026",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S5",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/658231ad-7203-4355-be99-2a162b722c0c.pdf",
+        "title": "Sun Pharmaceutical Industries Limited 30 October 2026 National ...",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S6",
+        "url": "https://www.multibagg.ai/market-pulse/articles/sun-pharma-us-approval-pipeline-ppt-cmwxnxkpl00052sp0bu9cqoqx",
+        "title": "Sun Pharma has 120 ANDAs and 12 NDAs pending USFDA approval | Market News & Analysis",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S7",
+        "url": "https://bsmedia.business-standard.com/_media/bs/data/announcements/bse/24022026/8ef19f3e-b9ef-4842-9ad9-d0b0120afe72.pdf",
+        "title": "[PDF] Sun Pharmaceutical Industries Limited 24 February 2026 National ...",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S8",
+        "url": "https://sunpharma.com/wp-content/uploads/2024/07/SPIL-AR2023-24-Business-Responsibility-and-Sustainability-Report.pdf",
+        "title": "[PDF] Business Responsibility and Sustainability Report | Sun Pharma",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S9",
+        "url": "https://sunpharma.com/wp-content/uploads/2022/08/Sun-Pharma_AR21-22-BUSINESS-RESPONSIBILITY-AND-SUSTAINABILITY-REPORT.pdf",
+        "title": "Business Responsibility and Sustainability Report | Sun Pharma",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S10",
+        "url": "https://bsmedia.business-standard.com/_media/bs/data/announcements/bse/02022026/26df0b53-76ff-41b0-bfef-cb37e833ef5b.pdf",
+        "title": "[PDF] Sun Pharmaceutical Industries Limited - image",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S11",
+        "url": "https://sunpharma.com/wp-content/uploads/2023/07/SPIL-AR2022-23-Business-Responsibility-and-Sustainability-Report.pdf",
+        "title": "Business Responsibility and Sustainability Report | Sun Pharma",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S12",
+        "url": "https://sunpharma.com/products",
+        "title": "Our Product Portfolio | Sun Pharmaceutical Industries Limited",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S13",
+        "url": "https://accesstomedicinefoundation.org/medialibrary/sun-pharma.pdf",
+        "title": "Sun Pharmaceutical Industries Ltd",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S14",
+        "url": "https://nsearchives.nseindia.com/corporate/SUNPHARMA456_24022026154119_IntimationSE20260224_Investor_Presenatation_Feb_2026_Signed.pdf",
+        "title": "[PDF] Sun Pharmaceutical Industries Limited 24 February 2026 ... - NSE",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      }
+    ],
+    "warnings": [],
+    "coverage": 9,
+    "quality_flags": [
+      "ticker: no primary candidate cited",
+      "revenue: no primary candidate cited",
+      "operating_margin: no primary candidate cited",
+      "pe_ratio: no primary candidate cited"
+    ]
+  },
+  {
+    "company": "Cipla Limited",
+    "status": "review_required",
+    "retrieved_at_utc": "2026-11-29T18:26:55.297359+00:00",
+    "fields": {
+      "ticker": {
+        "value": "NSE: CIPLA [S1], BOM: 500087 [S4]",
+        "source_ids": [
+          "S1",
+          "S4"
+        ]
+      },
+      "therapeutic_areas": {
+        "value": "Respiratory, antiretroviral, urology, cardiology, anti-infectives, Central Nervous System (CNS), anti-diabetes, dermatology, men's and women's health, pain/rheuma, and antiviral [S13, S14, S15]",
+        "source_ids": [
+          "S13",
+          "S14",
+          "S15"
+        ]
+      },
+      "rd_focus": {
+        "value": "Complex generics, respiratory inhalers (MDI, DPI, respules), branded retail medicines, and biosimilars/specialty pipeline assets [S2, S5, S13]",
+        "source_ids": [
+          "S2",
+          "S5",
+          "S13"
+        ]
+      },
+      "regulatory_approvals": {
+        "value": "USFDA approval for Nintedanib Capsules (100 mg and 150 mg) on April 3, 2026 [S5]; USFDA approval for a generic dry powder inhaler in three strengths [S6]; USFDA approval for generic Advair Diskus in July 2026 [S7]; USFDA approval for generic Ventolin HFA (albuterol sulfate inhalation aerosol) with exclusivity in April 2026 [S5, S7]; US FDA approval for generic Flovent HFA [S7]",
+        "source_ids": [
+          "S5",
+          "S6",
+          "S7"
+        ]
+      },
+      "esg_highlights": {
+        "value": "In reporting year FY 2025-26, Cipla achieved a 39% absolute reduction in Scope 1 (energy-based) and Scope 2 emissions compared to the FY 2023-24 baseline [S9]. Long-term targets include a 30% absolute reduction in Scope 1 and Scope 2 emissions from the FY 2023-24 baseline by FY 2029-30 for Global Operations, 80% renewable electricity for India manufacturing operations, water neutrality, zero waste to landfill, and Net Zero by 2050 [S9].",
+        "source_ids": [
+          "S9"
+        ]
+      },
+      "revenue": {
+        "value": "₹278,278 million (consolidated full-year FY 2026) [S1]",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      "operating_margin": {
+        "value": "17.40% (consolidated full-year FY 2026) [S1]",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      "pe_ratio": {
+        "value": "39.9 (Trailing Twelve Months as of Nov 22, 2026) [S4]",
+        "source_ids": [
+          "S4"
+        ]
+      },
+      "executive_summary": {
+        "value": "Cipla Limited reported consolidated full-year FY 2026 revenue of ₹278,278 million with an operating margin of 17.40% [S1]. The company maintains a strong focus on respiratory assets, complex generics, and domestic and regulated markets such as India, South Africa, and North America [S2, S13, S15]. R&D and regulatory milestones include multiple USFDA approvals in 2026, including nintedanib and various generic inhalers [S5, S6, S7]. On the ESG front, Cipla reported progress toward its sustainability targets, including a 39% absolute reduction in Scope 1 and Scope 2 emissions in FY 2025-26 relative to the FY 2023-24 baseline [S9].",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S5",
+          "S6",
+          "S7",
+          "S9",
+          "S13",
+          "S15"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://koalagains.com/stocks/NSE/CIPLA/financial-statement-analysis",
+        "title": "Cipla Limited (CIPLA) Financial Statement Analysis (2026)"
+      },
+      {
+        "id": "S2",
+        "url": "https://koalagains.com/stocks/NSE/CIPLA",
+        "title": "Cipla Limited (CIPLA) Stock Analysis & Key Metrics (2026)"
+      },
+      {
+        "id": "S3",
+        "url": "https://craytheon.com/stocks/cipla/performance",
+        "title": "Cipla Key Ratios — Debt/Equity, Current Ratio & ROE FY2026 | Craytheon"
+      },
+      {
+        "id": "S4",
+        "url": "https://www.smart-investing.in/mainFinancials.php?Company=CIPLA+LTD",
+        "title": "[BOM: 500087|NSE : CIPLA] CIPLA Financial Statement Analysis-Nov 22,2026"
+      },
+      {
+        "id": "S5",
+        "url": "https://www.multibagg.ai/market-pulse/articles/cipla-usfda-approvals-respiratory-portfolio-cmob13sjrru6pph0jmjxxfc4f",
+        "title": "Cipla USFDA approvals boost US respiratory pipeline 2026 | Market News & Analysis"
+      },
+      {
+        "id": "S6",
+        "url": "https://www.kalkine.co.in/article/healthcare/cipla-nsecipla-expands-its-product-pipeline-with-new-launches-a-us-inhaler-approval-and-281-andas-and-ndas",
+        "title": "Cipla (NSE:CIPLA) New Launches, US Inhaler Approval and Pipeline Update | Kalkine India"
+      },
+      {
+        "id": "S7",
+        "url": "https://news.alfafinder.com/news/cipla-teva-us-fda-approval-generic-flovent-hfa-asthma-treatment",
+        "title": "Cipla and Teva Secure First US FDA Approval for Generic Flovent HFA in $350M Market"
+      },
+      {
+        "id": "S8",
+        "url": "https://www.niftytrader.in/markets/cipla-jumps-4-percent-citi-us-catalysts",
+        "title": "Cipla Jumps 4% to Top Nifty; Citi Eyes Near-Term US Catalysts"
+      },
+      {
+        "id": "S9",
+        "url": "https://www.cipla.com/sites/default/files/2026/ESG-Supplementary-Disclosure-FY-2025-26.pdf",
+        "title": "ESG Supplementary - Disclosure 2025-26 - Cipla"
+      },
+      {
+        "id": "S10",
+        "url": "https://www.cipla.com/sites/default/files/Business-Responsibility-and-Sustainability-Report.pdf",
+        "title": "Business Responsibility & Sustainability Report - Cipla"
+      },
+      {
+        "id": "S11",
+        "url": "https://indiacsr.in/cipla-csr-spending-report-of-rs-85-crore-for-fy25",
+        "title": "Cipla CSR Spending Report Of Rs 85 Crore For FY25 I India CSR"
+      },
+      {
+        "id": "S12",
+        "url": "https://nsearchives.nseindia.com/corporate/CIPLA_01062026233621_Cipla_BRSR_FY26_signed.pdf",
+        "title": "https://nsearchives.nseindia.com/corporate/CIPLA_01062026233621_Cipla_BRSR_FY26_signed.pdf"
+      },
+      {
+        "id": "S13",
+        "url": "https://www.cipla.com/sites/default/files/Cipla-AR-Spread-2025-26.pdf",
+        "title": "Annual Report 2025-26 (Double page) - Cipla"
+      },
+      {
+        "id": "S14",
+        "url": "https://www.indiainfoline.com/company/cipla-ltd/management-discussions",
+        "title": "Cipla Ltd Management Discussions | India Infoline"
+      },
+      {
+        "id": "S15",
+        "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=523e04b9-0d52-48fb-9701-58afda7b9eb6.pdf",
+        "title": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=523e04b9-0d52-48fb-9701-58afda7b9eb6.pdf"
+      },
+      {
+        "id": "S16",
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/523e04b9-0d52-48fb-9701-58afda7b9eb6.pdf",
+        "title": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/523e04b9-0d52-48fb-9701-58afda7b9eb6.pdf"
+      }
+    ],
+    "warnings": [],
+    "coverage": 9
+  },
+  {
+    "company": "Dr. Reddy's Laboratories Limited",
+    "status": "review_required",
+    "retrieved_at_utc": "2026-11-30T21:14:07.006579+00:00",
+    "fields": {
+      "ticker": {
+        "value": "NYSE: RDY, NSE: DRREDDY",
+        "source_ids": [
+          "S1",
+          "S13"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "therapeutic_areas": {
+        "value": "Oncology, Immunology, Gastroenterology, Cardiovascular, Neuroscience, Dermatology, Diabetology, and Pain Management",
+        "source_ids": [
+          "S13",
+          "S16"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "rd_focus": {
+        "value": "Complex generics, biosimilars, active pharmaceutical ingredients (APIs), novel biologics, peptides, injectables, and first-to-market formulations with emphasis on oncology and specialty products",
+        "source_ids": [
+          "S13",
+          "S16"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "regulatory_approvals": {
+        "value": "USFDA approval for LORATADINE AND PSEUDOEPHEDRINE SULFATE on October 23, 2026 [S8]; USFDA approval for NINTEDANIB ESYLATE on May 15, 2026 [S8]; USFDA approval for ELTROMBOPAG, ELTROMBOPAG OLAMINE on March 16, 2026 [S8]; USFDA approval for SUGAMMADEX SODIUM on July 28, 2026 [S8]",
+        "source_ids": [
+          "S8"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "esg_highlights": {
+        "value": "For reporting year FY 2025-26, total Scope 1 emissions were 1,16,841 metric tonnes of CO2 equivalent and total Scope 2 emissions (market-based) were 57,977 metric tonnes of CO2 equivalent [S1]. Power consumption through renewable sources was 78% [S10]. Targets include an SBTi-validated 80% absolute Scope 1 and 2 reduction target by FY2030, a 51.6% Scope 3 intensity reduction target by FY2030, and a value-chain net-zero target for FY2045 [S9].",
+        "source_ids": [
+          "S1",
+          "S9",
+          "S10"
+        ],
+        "review_flags": []
+      },
+      "revenue": {
+        "value": "₹335,933 million (consolidated basis, FY 2026)",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "operating_margin": {
+        "value": "14.66% (consolidated basis, FY 2026)",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited",
+          "multiple margin observations in evidence; periods/definitions require reconciliation: [(14.66, 'S1'), (15.0, 'S2'), (24.3, 'S2')]"
+        ]
+      },
+      "pe_ratio": {
+        "value": "24.0x (trailing basis, as of FY 2026)",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited",
+          "precise valuation date not established"
+        ]
+      },
+      "executive_summary": {
+        "value": "Dr. Reddy's Laboratories Limited demonstrated operational resilience in FY 2026, delivering consolidated annual revenues of ₹335,933 million [S1] (or ₹33,593.30 crore [S3]) despite exclusivity erosion of generic lenalidomide in the United States [S3]. Growth was supported by performance in India formulations, Emerging Markets, and Europe [S3]. Annual operating margin for FY 2026 was reported at 14.66% [S1], reflecting margin compression from increased SG&A and R&D expenses alongside pricing pressures in base generics [S1]. The company continues to advance its R&D and pipeline focus in complex generics, biosimilars, and specialty therapeutic areas [S13, S16].",
+        "source_ids": [
+          "S1",
+          "S3",
+          "S13",
+          "S16"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://koalagains.com/stocks/NSE/DRREDDY",
+        "title": "Dr. Reddy's Laboratories Limited (DRREDDY) Stock Analysis & Key Metrics (2026)",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S2",
+        "url": "https://www.stocktitan.net/financials/RDY",
+        "title": "Dr. Reddy's Laboratories Limited (RDY) Financials FY2026: Revenue $3.6B, Net Income $456.6M | Income Statement & Balance Sheet",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S3",
+        "url": "https://finminutes.com/company/dr-reddys-laboratories",
+        "title": "Dr. Reddy's Laboratories Ltd. (DRREDDY) — Share Price, Financials & Forensic Analysis | FinMinutes",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S4",
+        "url": "https://simplywall.st/stocks/in/pharmaceuticals-biotech/nse-drreddy/dr-reddys-laboratories-shares/past",
+        "title": "Dr. Reddy's Laboratories (NSEI:DRREDDY) - Earnings & Revenue Performance - Simply Wall St",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S5",
+        "url": "https://www.marketbeat.com/stocks/NYSE/RDY/fda-events",
+        "title": "Dr. Reddy's Laboratories (RDY) FDA Approvals, PDUFA Dates & Drug Alerts 2026",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S6",
+        "url": "https://www.sharekhan.com/stock/dr-reddy's-laboratories-ltd",
+        "title": "Dr Reddy's Laboratories Ltd,Price Rs. 1388.00 (-0.45%) | on Thu 26/11/2026,16:1:0 | Mirae Asset Sharekhan",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S7",
+        "url": "https://www.sharekhan.com/stock/dr-reddy%27s-laboratories-ltd",
+        "title": "Dr Reddy's Laboratories Ltd,Price Rs. 1374.15 (-1.00%) | on Fri 27/11/2026,16:1:0 | Mirae Asset Sharekhan",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S8",
+        "url": "https://pharmaroz.com/company/dr-reddys",
+        "title": "Dr. Reddy's Laboratories USFDA Status — Inspections, Form 483, OAI & Warning Letters | PharmaRoz",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S9",
+        "url": "https://www.sustainabilityreports.com/dr-reddys-laboratories/2026/integrated-annual-report",
+        "title": "Dr Reddy's Laboratories Ltd 2026 Integrated Report - Free PDF",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S10",
+        "url": "https://nsearchives.nseindia.com/corporate/DRREDDY_30062026193546_BRSR_signed.pdf",
+        "title": "https://nsearchives.nseindia.com/corporate/DRREDDY_30062026193546_BRSR_signed.pdf",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S11",
+        "url": "https://www.marketscreener.com/quote/stock/DR-REDDY-S-LABORATORIES-L-6492671/news/Dr-Reddy-Laboratories-BRSR-2024-25-50367490",
+        "title": "Dr Reddy Laboratories : BRSR 2024-25 | MarketScreener",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S12",
+        "url": "https://www.drreddys.com/cms/cms/sites/default/files/2022-07/BRSR_FY2022.pdf",
+        "title": "https://www.drreddys.com/cms/cms/sites/default/files/2022-07/BRSR_FY2022.pdf",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S13",
+        "url": "https://intuitionlabs.ai/companies/pharma/dr-reddy-s-laboratories-ltd",
+        "title": "Dr. Reddy's Laboratories Ltd. - Company Profile",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S14",
+        "url": "https://akta.pro/company-profiles/0002zy7/dr-reddy-s-laboratories",
+        "title": "Dr. Reddy’s Laboratories company profile: firmographics, business model, customers, competitors | akta.pro",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S15",
+        "url": "https://pestel-analysis.com/products/drreddys-bcg-matrix",
+        "title": "Dr. Reddy's Laboratories BCG Matrix Analysis – Pestel-analysis.com",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S16",
+        "url": "https://www.stocktitan.net/overview/RDY",
+        "title": "RDY Stock Price, News & Analysis | Dr. Reddy's Laboratories",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      }
+    ],
+    "warnings": [],
+    "coverage": 9,
+    "quality_flags": [
+      "ticker: no primary candidate cited",
+      "therapeutic_areas: no primary candidate cited",
+      "rd_focus: no primary candidate cited",
+      "regulatory_approvals: no primary candidate cited",
+      "revenue: no primary candidate cited",
+      "operating_margin: no primary candidate cited",
+      "operating_margin: multiple margin observations in evidence; periods/definitions require reconciliation: [(14.66, 'S1'), (15.0, 'S2'), (24.3, 'S2')]",
+      "pe_ratio: no primary candidate cited",
+      "pe_ratio: precise valuation date not established",
+      "executive_summary: no primary candidate cited"
+    ]
+  },
+  {
+    "company": "Lupin Limited",
+    "status": "review_required",
+    "retrieved_at_utc": "2026-11-30T21:14:20.240400+00:00",
+    "fields": {
+      "ticker": {
+        "value": "NSE: LUPIN [S8]",
+        "source_ids": [
+          "S8"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "therapeutic_areas": {
+        "value": "Cardiovascular, respiratory, diabetes, gastrointestinal, women’s health, anti-tuberculosis, paediatrics, anti-infectives, asthma, and central nervous system [S16, S14]",
+        "source_ids": [
+          "S16",
+          "S14"
+        ],
+        "review_flags": []
+      },
+      "rd_focus": {
+        "value": "Complex generics, specialty medicines, biosimilars, inhalation therapies, injectables, and differentiated therapies [S16]",
+        "source_ids": [
+          "S16"
+        ],
+        "review_flags": []
+      },
+      "regulatory_approvals": {
+        "value": "US FDA tentative approval for Sugammadex Injection (March 31, 2026) and Pitolisant Tablets (March 25, 2026) [S5]; US FDA approval for Amifampridine Tablets [S6]; US FDA approval for Phytonadione Injectable Emulsion USP (October 8, 2026) [S8]; USFDA approval for Dalbavancin Injection (NDA 221313, signed November 18, 2026, announced November 25, 2026) and ANDA for Sitagliptin and Metformin Hydrochloride Tablets (Janumet generic, announced November 25, 2026) [S7]",
+        "source_ids": [
+          "S5",
+          "S6",
+          "S7",
+          "S8"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "esg_highlights": {
+        "value": "For FY 2025-26, total Scope 1 emissions were 61,951 MT of CO2e, total Scope 2 emissions (Location Based) were 2,72,713 MT of CO2e, and total Scope 2 emissions (Market Based) were 1,87,863 MT of CO2e [S10]. Reduced 41% of Scope-1 and Scope-2 emissions compared to the FY23 baseline [S9]. Renewable electricity at 33% and renewable energy at 51% in India [S9]. Total water consumption was 1,625,377 KL [S10].",
+        "source_ids": [
+          "S9",
+          "S10"
+        ],
+        "review_flags": []
+      },
+      "revenue": {
+        "value": "₹27,958 crore (consolidated) for FY26 [S1]",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "operating_margin": {
+        "value": "23.58 (over the twelve months ended September 30, 2026) [S2]",
+        "source_ids": [
+          "S2"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "pe_ratio": {
+        "value": "17.82 (trailing basis as of September 30, 2026) [S2]",
+        "source_ids": [
+          "S2"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "executive_summary": {
+        "value": "Lupin Limited is an Indian multinational pharmaceutical company specializing in branded formulations, generics, APIs, and biosimilars across diverse therapeutic areas such as cardiovascular, respiratory, diabetes, and anti-tuberculosis medicines. Supported by recent regulatory approvals and tentative approvals from the US FDA, the company continues to expand its pipeline in complex generics, biosimilars, and injectables. Financially, Lupin reported consolidated revenue of ₹27,958 crore for FY26 with a trailing P/E ratio of 17.82 as of September 30, 2026.",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S5",
+          "S7",
+          "S14",
+          "S16"
+        ],
+        "review_flags": []
+      }
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://mool.ai/research/nse/lupin",
+        "title": "Lupin (LUPIN) research · Mool",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S2",
+        "url": "https://www.roic.ai/quote/LUPIN.NS/statistics",
+        "title": "Lupin Limited Statistics — LUPIN Key Data & Ratios | Roic AI",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S3",
+        "url": "https://www.stockmetric.net/nse/lupin-annual-report-analysis",
+        "title": "Lupin Limited (NSE:LUPIN) Annual Report 2026 Analysis - Stock Metric",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S4",
+        "url": "https://rblmarketing.s3.ap-south-1.amazonaws.com/media/2026/02/16081216/BUY-Lupin-Limited-Q3FY26-Result-1.pdf",
+        "title": "https://rblmarketing.s3.ap-south-1.amazonaws.com/media/2026/02/16081216/BUY-Lupin-Limited-Q3FY26-Result-1.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S5",
+        "url": "https://www.multibagg.ai/market-pulse/articles/lupin-usfda-tentative-approvals-generics-cmpbizxbe9ldunv0jfte6lcs4",
+        "title": "Lupin gets US FDA tentative approvals for 2 generics | Market News & Analysis",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S6",
+        "url": "https://news.alfafinder.com/news/lupin-receives-us-fda-approval-amifampridine-tablets-180-day-exclusivity",
+        "title": "Lupin Receives US FDA Approval for Amifampridine Tablets with 180-Day Exclusivity",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S7",
+        "url": "https://ehealth.eletsonline.com/2026/11/lupin-dalbavancin-usfda",
+        "title": "Lupin USFDA Approvals: Dalbavancin, Janumet - Elets eHealth",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S8",
+        "url": "https://synapse.patsnap.com/organization/71a8599ccf8f63c713f8b26c8dc54c90",
+        "title": "Lupin Ltd. - Drug pipelines, Patents, Clinical trials - Synapse",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S9",
+        "url": "https://www.lupin.com/integrated-report-2026/img/reports/business-responsibility_sustainability-report.pdf",
+        "title": "https://www.lupin.com/integrated-report-2026/img/reports/business-responsibility_sustainability-report.pdf",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S10",
+        "url": "https://www.lupin.com/uploads/Business_Responsibility_and_Sustainability_Report_6b86b188d5.pdf",
+        "title": "Business Responsibility and Sustainability Report - Lupin",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S11",
+        "url": "https://nsearchives.nseindia.com/corporate/Lupin2_13072026204444_SE_Letter_for_BRSR.pdf",
+        "title": "https://nsearchives.nseindia.com/corporate/Lupin2_13072026204444_SE_Letter_for_BRSR.pdf",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S12",
+        "url": "https://www.lupin.com/esg-report/img/reports/business-responsibility_sustainability-report.pdf",
+        "title": "Business Responsibility & Sustainability Report - Lupin",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S13",
+        "url": "https://transdatanexus.com/supplier-profile/lupin-limited",
+        "title": "Lupin Limited — Pharmaceutical Exporter Profile (2026) | 38 Products, $271.4M Trade | TransData Nexus",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S14",
+        "url": "https://askcyborg.com/company/lupin",
+        "title": "Lupin Limited company overview 2026: revenue $2.81B, Cyborg Score 7/10 | AskCyborg",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S15",
+        "url": "https://dcfmodeling.com/blogs/vision/lupinns-mission-vision",
+        "title": "Mission Statement, Vision, & Core Values (2026) of Lupin (LUPINNS)",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S16",
+        "url": "https://www.lupin.com/integrated-report-2026/about-lupin.html",
+        "title": "Lupin - Integrated Report 2025 - 2026",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      }
+    ],
+    "warnings": [],
+    "coverage": 9,
+    "quality_flags": [
+      "ticker: no primary candidate cited",
+      "regulatory_approvals: no primary candidate cited",
+      "revenue: no primary candidate cited",
+      "operating_margin: no primary candidate cited",
+      "pe_ratio: no primary candidate cited"
+    ]
+  },
+  {
+    "company": "Divi's Laboratories Limited",
+    "status": "review_required",
+    "retrieved_at_utc": "2026-11-30T21:17:43.780688+00:00",
+    "fields": {
+      "ticker": {
+        "value": "NSE:DIVISLAB",
+        "source_ids": [
+          "S1",
+          "S4"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "therapeutic_areas": {
+        "value": "Cardiovascular, inflammation, cancer/oncology, central nervous system (CNS), and antivirals",
+        "source_ids": [
+          "S14",
+          "S15"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "rd_focus": {
+        "value": "High-entry-barrier molecules, regulated markets, custom synthesis of GLP-1 related intermediates and APIs, contrast media and complex APIs manufacturing, and over 10 new generic molecules coming off-patent during 2025-2026",
+        "source_ids": [
+          "S5"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "regulatory_approvals": {
+        "value": "Not found",
+        "source_ids": [],
+        "review_flags": [
+          "missing"
+        ]
+      },
+      "esg_highlights": {
+        "value": "For FY 2025-26, Divi's Laboratories reported sustainability initiatives including conservation of ~1,59,500 KL of water and reduction of ~46 MT of plastic packaging waste [S10]. The company reduced ~13,500 TCO2e of GHG emissions and conserved ~8,290 GJ of energy through operational initiatives during FY 2025-26 [S11]. Long-term sustainability targets for 2030 include reducing absolute Scope 1 and Scope 2 GHG emissions by 5% and intensity-based Scope 1 and Scope 2 GHG emissions by 25% [S12].",
+        "source_ids": [
+          "S10",
+          "S11",
+          "S12"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "revenue": {
+        "value": "₹105.60B consolidated for fiscal year 2026",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "operating_margin": {
+        "value": "28.2% for FY 2026 on a consolidated basis",
+        "source_ids": [
+          "S4"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "pe_ratio": {
+        "value": "73.24 (trailing basis as of September 30, 2026)",
+        "source_ids": [
+          "S2"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "executive_summary": {
+        "value": "Divi's Laboratories Limited is an Indian multinational pharmaceutical company headquartered in Hyderabad, specializing in active pharmaceutical ingredients (APIs), intermediates, nutraceutical ingredients, and custom synthesis services for global innovators and generic companies. For the fiscal year 2026, the company posted consolidated total revenue of ₹105.60B and a net income of ₹25.68B, supported by an operating margin of 28.2%. Divi's maintains strong operational compliance, as demonstrated by a clean NAI USFDA inspection at its Unit-1 facility in November 2025, and continues to expand its manufacturing capabilities and pipeline in high-margin custom synthesis, contrast media, and off-patent generic molecules.",
+        "source_ids": [
+          "S1",
+          "S4",
+          "S6",
+          "S7",
+          "S13",
+          "S15"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://www.stockmetric.net/nse/divislab-annual-report-analysis",
+        "title": "Divi's Laboratories Limited (NSE:DIVISLAB) Annual Report 2026 Analysis - Stock Metric",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S2",
+        "url": "https://www.roic.ai/quote/DIVISLAB.BO/statistics",
+        "title": "Divi's Laboratories Limited Statistics — DIVISLAB Key Data & Ratios | Roic AI",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S3",
+        "url": "https://simplywall.st/stocks/in/pharmaceuticals-biotech/nse-divislab/divis-laboratories-shares/past",
+        "title": "Divi's Laboratories (NSEI:DIVISLAB) - Earnings & Revenue Performance - Simply Wall St",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S4",
+        "url": "https://www.alphave.in/financials/divi-s-laboratories",
+        "title": "Divi's Laboratories Financials — Balance Sheet, P&L & Ratios",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S5",
+        "url": "https://matrixbcg.com/blogs/growth-strategy/divislabs",
+        "title": "What is Growth Strategy and Future Prospects of Divi's Laboratories Company? – GrowthShareMatrix.com",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S6",
+        "url": "https://pharmaroz.com/company/divis",
+        "title": "Divi's Laboratories USFDA Status — Inspections, Form 483, OAI & Warning Letters | PharmaRoz",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S7",
+        "url": "https://businessupturn.com/business/corporates/divis-laboratories-clears-usfda-inspection-at-telangana-facility-with-zero-483-observations",
+        "title": "Divi’s Laboratories clears USFDA inspection at Telangana facility with zero 483 observations · Business Upturn",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S8",
+        "url": "https://baike.baidu.com/en/item/Divi%27s%20Laboratories/7663518",
+        "title": "Divi's Laboratories（Indian pharmaceutical company）_Baiduwiki",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S9",
+        "url": "https://www.sustainabilityreports.com/divis-laboratories/2025/sustainability-report",
+        "title": "Divis Laboratories Ltd 2025 Sustainability Report - Free PDF",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S10",
+        "url": "https://www.divislabs.com/wp-content/uploads/2026/07/BRSR-Report-2025-26.pdf",
+        "title": "Business Responsibility & Sustainability Report | Divi's Laboratories",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S11",
+        "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Sustainbility-Report-2025-26.pdf",
+        "title": "Leading with P urpose. - Divi's Laboratories",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S12",
+        "url": "https://www.divislabs.com/wp-content/uploads/2025/08/BRSR-Report-2024-25.pdf",
+        "title": "https://www.divislabs.com/wp-content/uploads/2025/08/BRSR-Report-2024-25.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S13",
+        "url": "https://askcyborg.com/preview/divislaboratories",
+        "title": "Divi's Laboratories Limited Business Model & Cyborg Score 7/10 (2026) | AskCyborg",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S14",
+        "url": "https://www.globaldata.com/company-profile/divis-laboratories-ltd",
+        "title": "Divi's Laboratories Ltd Company Profile - Overview",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S15",
+        "url": "https://dcf-model.com/blogs/history/divislabns",
+        "title": "Divi's Laboratories (DIVISLABNS): history, ownership, mission, how it works & makes money",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S16",
+        "url": "https://www.careratings.com/upload/CompanyFiles/PR/202609120956_Divi's_Laboratories_Limited.pdf",
+        "title": "https://www.careratings.com/upload/CompanyFiles/PR/202609120956_Divi's_Laboratories_Limited.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S17",
+        "url": "https://www.business-standard.com/topic/divi-s-labs",
+        "title": "Divi's Labs : Latest News Headlines, Videos and Photo Galleries on Divi's Labs | Business Standard",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S18",
+        "url": "https://www.careratings.com/upload/CompanyFiles/PR/202508130856_Divis_Laboratories_Limited.pdf",
+        "title": "[PDF] Divi's Laboratories Limited",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S19",
+        "url": "https://www.careratings.com/upload/CompanyFiles/PR/202609120956_Divi%27s_Laboratories_Limited.pdf",
+        "title": "202609120956_Divi's_Laboratories_Limited.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      }
+    ],
+    "warnings": [],
+    "coverage": 8,
+    "quality_flags": [
+      "ticker: no primary candidate cited",
+      "therapeutic_areas: no primary candidate cited",
+      "rd_focus: no primary candidate cited",
+      "regulatory_approvals: missing",
+      "esg_highlights: no primary candidate cited",
+      "revenue: no primary candidate cited",
+      "operating_margin: no primary candidate cited",
+      "pe_ratio: no primary candidate cited",
+      "executive_summary: no primary candidate cited"
+    ]
+  },
+  {
+    "company": "Torrent Pharmaceuticals Limited",
+    "status": "review_required",
+    "retrieved_at_utc": "2026-11-30T21:27:29.802318+00:00",
+    "fields": {
+      "ticker": {
+        "value": "TORNTPHARM (NSE) [S2, S5]",
+        "source_ids": [
+          "S2",
+          "S5"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "therapeutic_areas": {
+        "value": "Cardiovascular (CV), Central Nervous System (CNS), gastrointestinal, diabetology, anti-infective, urology, pain management, anti-diabetic, anti-microbial, dermatologic, gynecology, oncology, nephrology, and neuro-psychiatric [S13, S14, S15]",
+        "source_ids": [
+          "S13",
+          "S14",
+          "S15"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "rd_focus": {
+        "value": "Small molecule drugs, biosimilars, colony-stimulating factors, and monoclonal antibodies targeting immune system diseases, hemic and lymphatic diseases, and infectious diseases [S7]",
+        "source_ids": [
+          "S7"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "regulatory_approvals": {
+        "value": "USFDA tentative approval for VERICIGUAT on April 20, 2026, and USFDA tentative approval for RUXOLITINIB on March 23, 2026 [S5]",
+        "source_ids": [
+          "S5"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "esg_highlights": {
+        "value": "Achieved a 32.4 percent reduction in combined Scope 1 and Scope 2 greenhouse gas emissions in FY 2025-26 compared with the FY 2019-20 baseline, expanded renewable energy capacity to 8.15 MW, generated 27.07 million kWh of renewable electricity, and invested more than ₹85 crore in renewable energy infrastructure [S9]",
+        "source_ids": [
+          "S9"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "revenue": {
+        "value": "₹13,980 crores (consolidated) for FY 2025-26 [S11]",
+        "source_ids": [
+          "S11"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "operating_margin": {
+        "value": "31.28% (consolidated operating margin excluding other income) for the year-ending March 2026 [S4]",
+        "source_ids": [
+          "S4"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "pe_ratio": {
+        "value": "66.02x for the year-ending March 2026 (Trailing basis) [S3]",
+        "source_ids": [
+          "S3"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "executive_summary": {
+        "value": "Torrent Pharmaceuticals Limited is an Indian pharmaceutical company focused on major therapeutic segments including cardiovascular, central nervous system, and gastrointestinal care. For the fiscal year 2025-26, the company reported consolidated revenues of ₹13,980 crores with an operating margin of 31.28%. Regulatory milestones in early 2026 include USFDA tentative approvals for VERICIGUAT and RUXOLITINIB. On the ESG front, Torrent reduced combined Scope 1 and Scope 2 emissions by 32.4% in FY 2025-26 against its baseline, supported by expanded renewable energy capacity.",
+        "source_ids": [
+          "S4",
+          "S5",
+          "S9",
+          "S11",
+          "S13"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://simplywall.st/stocks/in/pharmaceuticals-biotech/bse-500420/torrent-pharmaceuticals-shares/past",
+        "title": "Torrent Pharmaceuticals (BSE:500420) - Earnings & Revenue Performance - Simply Wall St",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S2",
+        "url": "https://stockanalysis.com/quote/nse/TORNTPHARM",
+        "title": "Torrent Pharmaceuticals (NSE:TORNTPHARM) Stock Price & Overview",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S3",
+        "url": "https://www.tradingview.com/news/moneycontrol:a540009f4094b:0-torrent-pharmaceuticals-shares-fall-2-08",
+        "title": "Torrent Pharmaceuticals Shares Fall 2.08% — TradingView News",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S4",
+        "url": "https://smart-investing.in/mainFinancials.php?Company=TORRENT+PHARMACEUTICALS+LTD",
+        "title": "[BOM: 500420|NSE : TORNTPHARM] TORRENT PHARMACEUTICALS Financial Statement Analysis-Oct 24,2026",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S5",
+        "url": "https://pharmaroz.com/company/torrent-pharma",
+        "title": "Torrent Pharmaceuticals USFDA Status — Inspections, Form 483, OAI & Warning Letters | PharmaRoz",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S6",
+        "url": "https://www.sharekhan.com/stock/torrent-pharmaceuticals-ltd",
+        "title": "Torrent Pharmaceuticals Ltd,Price Rs. 5012.60 (-0.20%) | on Mon 30/11/2026,13:53:0 | Mirae Asset Sharekhan",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S7",
+        "url": "https://synapse.patsnap.com/organization/c8d0ad31e944c419d72ccab98081d33e",
+        "title": "Torrent Pharmaceuticals Ltd. - Drug pipelines, Patents, Clinical trials - Synapse",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S8",
+        "url": "https://www.drugpatentwatch.com/p/applicant/Torrent+Pharms",
+        "title": "TORRENT PHARMS drug pipeline, international patents",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S9",
+        "url": "https://greentechlead.com/sustainability/torrent-pharmaceuticals-cuts-emissions-by-32-4-expands-renewable-energy-capacity-to-8-15-mw-in-fy26-sustainability-report-53806",
+        "title": "Torrent Pharmaceuticals Cuts Emissions by 32.4%, Expands Renewable Energy Capacity to 8.15 MW in FY26 Sustainability Report - GreentechLead",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S10",
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_24244_TORNTPHARM_2023_2024_29062024192441.pdf",
+        "title": "TORRENT PHARMACEUTICALS LIMITED 29th June, 2",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S11",
+        "url": "https://www.sustainabilityreports.com/torrent-pharmaceuticals/2026/integrated-annual-report",
+        "title": "Torrent Pharmaceuticals Ltd 2026 Integrated Report - Free PDF",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S12",
+        "url": "https://www.businessupturn.com/business/torrent-pharmaceuticals-releases-business-responsibility-and-sustainability-report-for-fy-2025-26",
+        "title": "Torrent Pharmaceuticals releases business responsibility and sustainability report for FY 2025-26 · Business Upturn",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S13",
+        "url": "https://www.globaldata.com/company-profile/torrent-pharmaceuticals-ltd",
+        "title": "Torrent Pharmaceuticals Ltd Company Profile - Overview - GlobalData",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S14",
+        "url": "https://transdatanexus.com/supplier-profile/torrent-pharmaceuticals-limited",
+        "title": "Torrent Pharmaceuticals Limited — Pharmaceutical Exporter Profile (2026) | 43 Products, $219.4M Trade | TransData Nexus",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S15",
+        "url": "https://investyadnya.in/stock-o-meter/torrent-pharmaceuticals",
+        "title": "Torrent Pharmaceuticals Stock Fundamental Analysis - Financial Results & Equity Research | Invest Yadnya Stock-o-Meter",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S16",
+        "url": "https://koalagains.com/stocks/NSE/TORNTPHARM/competition",
+        "title": "Torrent Pharmaceuticals Limited (TORNTPHARM) Competitive Analysis & Comparison (2026)",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      }
+    ],
+    "warnings": [],
+    "coverage": 9,
+    "quality_flags": [
+      "ticker: no primary candidate cited",
+      "therapeutic_areas: no primary candidate cited",
+      "rd_focus: no primary candidate cited",
+      "regulatory_approvals: no primary candidate cited",
+      "esg_highlights: no primary candidate cited",
+      "revenue: no primary candidate cited",
+      "operating_margin: no primary candidate cited",
+      "pe_ratio: no primary candidate cited",
+      "executive_summary: no primary candidate cited"
+    ]
+  },
+  {
+    "company": "Aurobindo Pharma Limited",
+    "status": "review_required",
+    "retrieved_at_utc": "2026-11-30T21:27:49.664137+00:00",
+    "fields": {
+      "ticker": {
+        "value": "NSE: AUROPHARMA [S1]",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "therapeutic_areas": {
+        "value": "CNS, antiretrovirals, cardiovascular, antibiotics, gastroenterology, anti-diabetics, oncology, and dermatology [S12, S14]",
+        "source_ids": [
+          "S12",
+          "S14"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "rd_focus": {
+        "value": "Generic formulations, active pharmaceutical ingredients (APIs), injectables, and biosimilars with 14 biosimilars in Phase 3 studies as of FY26 [S5, S13]",
+        "source_ids": [
+          "S5",
+          "S13"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "regulatory_approvals": {
+        "value": "USFDA final approval for Glycerol Phenylbutyrate Oral Liquid on April 20, 2026; USFDA final approval for generic Dapagliflozin Tablets on April 7, 2026; Health Canada approvals for Dyrupeg and Bevqolva during FY26 [S5, S6, S7]",
+        "source_ids": [
+          "S5",
+          "S6",
+          "S7"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "esg_highlights": {
+        "value": "In FY26 BRSR reporting, Aurobindo Pharma consumed 1,70,250 MWh of renewable power (18.4% share), aims for 40% renewable energy by 2030 (baseline 2025), targets 25% reduction in carbon footprint (Scope 1 and 2) by 2030, and reported FY2025-26 Scope 1 emissions of 912,276 tCO2e, Scope 2 emissions of 533,286 tCO2e, and Scope 3 emissions of 606,351 tCO2e [S8, S10]",
+        "source_ids": [
+          "S8",
+          "S10"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "revenue": {
+        "value": "Consolidated revenue from operations of ₹33,653 crore for FY26 [S2]",
+        "source_ids": [
+          "S2"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "operating_margin": {
+        "value": "15.1% for FY26 [S1]",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "pe_ratio": {
+        "value": "26.0 on the last four quarters' profit at the 19 November 2026 close [S1]",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "executive_summary": {
+        "value": "Aurobindo Pharma Limited reported consolidated revenue of ₹33,653 crore for FY26, reflecting a 6.1% year-on-year growth [S2]. The company maintains a diversified product portfolio spanning major therapeutic areas and advanced R&D initiatives including biosimilars [S5, S12, S14]. Regulatory milestones include multiple USFDA and Health Canada approvals during 2026 [S5, S6, S7]. ESG disclosures for FY26 highlight renewable energy adoption and carbon footprint tracking for Scope 1, 2, and 3 emissions [S8, S10].",
+        "source_ids": [
+          "S2",
+          "S5",
+          "S6",
+          "S7",
+          "S8",
+          "S10",
+          "S12",
+          "S14"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://www.alphave.in/financials/aurobindo-pharma",
+        "title": "Aurobindo Pharma Financials — Balance Sheet, P&L & Ratios",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S2",
+        "url": "https://www.whalesbook.com/company/announcements/AUROPHARMA",
+        "title": "Aurobindo Pharma Limited Announcements | Whalesbook",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S3",
+        "url": "https://www.marketsmojo.com/news/result-analysis/aurobindo-pharma-q4-fy26-margin-pressure-clouds-strong-revenue-growth-4005346",
+        "title": "Aurobindo Pharma Q4 FY26: Margin Pressure Clouds Strong R...",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S4",
+        "url": "https://t.co/KUwKE8sSEc",
+        "title": "Aurobindo Pharma: Of Auroactive Pharma Private Limited with Apitoria Pharma Private Limited…",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S5",
+        "url": "https://www.aurobindo.com/api/uploads/annualreports/Aurobindo-Pharma-IR-2026_For-web.pdf",
+        "title": "Decades of - Aurobindo Pharma",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S6",
+        "url": "https://www.indianpharmapost.com/drug-approval/lite/aurobindo-pharma-wins-usfda-nod-for-rare-disease-drug-set-for-immediate-launch-19826",
+        "title": "Aurobindo Pharma wins USFDA nod for rare disease drug set for immediate launch",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S7",
+        "url": "https://www.whalesbook.com/corporate-news/English/healthcarebiotech/Aurobindo-Pharma-Wins-USFDA-Approval-for-dollar102B-Diabetes-Drug-Generic/69d4ffa531d4f2ab4811bac5",
+        "title": "Aurobindo Pharma Wins USFDA Approval for $10.2B Diabetes Drug Generic | Whalesbook Corporate News",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S8",
+        "url": "https://scanx.trade/stock-market-news/companies/aurobindo-pharma-submits-fy26-sustainability-report-with-esg-metrics/47314844",
+        "title": "Aurobindo Pharma submits FY26 sustainability report with ESG metrics",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S9",
+        "url": "https://www.aurobindo.com/images/sustainablity/report/Aurobindo-Pharma_Sustainability-Report_Final_LowRes_Single-spread.pdf",
+        "title": "https://www.aurobindo.com/images/sustainablity/report/Aurobindo-Pharma_Sustainability-Report_Final_LowRes_Single-spread.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S10",
+        "url": "https://www.climes.io/companies/aurobindo-pharma",
+        "title": "Aurobindo Pharma: Carbon Disclosure, Scope 1, 2 and 3 | Climes",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S11",
+        "url": "https://products.aurobindo.com/img/Aurobindo-Pharma_Sustainability-Report_Final_LowRes_Double-spread_For-upload.pdf",
+        "title": "Aurobindo-Pharma_Sustainability-Report_Final_LowRes_Double-spread_For-upload.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S12",
+        "url": "https://leadiq.com/c/aurobindo-pharma-ltd/60921b04455c0e3bf3085865",
+        "title": "AUROBINDO PHARMA LTD Company Overview, Contact Details & Competitors | LeadIQ",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S13",
+        "url": "https://growthinvesting.net/stock/NSEI-AUROPHARMA/profile",
+        "title": "Aurobindo Pharma stock | 2026 earnings growth & current analysis",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S14",
+        "url": "https://hdfcsky.com/stocks/aurobindo-pharma-ltd",
+        "title": "Aurobindo Pharma Share Price Today - Aurobindo Pharma Ltd. Stock Price Live NSE/BSE",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      }
+    ],
+    "warnings": [],
+    "coverage": 9,
+    "quality_flags": [
+      "ticker: no primary candidate cited",
+      "therapeutic_areas: no primary candidate cited",
+      "rd_focus: no primary candidate cited",
+      "regulatory_approvals: no primary candidate cited",
+      "esg_highlights: no primary candidate cited",
+      "revenue: no primary candidate cited",
+      "operating_margin: no primary candidate cited",
+      "pe_ratio: no primary candidate cited",
+      "executive_summary: no primary candidate cited"
+    ]
+  },
+  {
+    "company": "Zydus Lifesciences Limited",
+    "status": "review_required",
+    "retrieved_at_utc": "2026-11-30T21:28:05.453684+00:00",
+    "fields": {
+      "ticker": {
+        "value": "NSE: ZYDUSLIFE [S2], BOM: 532321 [S1]",
+        "source_ids": [
+          "S1",
+          "S2"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "therapeutic_areas": {
+        "value": "Oncology, cardiology, diabetology, immunology, infectious diseases, rare diseases, cardiovascular, metabolic disorders, gastrointestinal, women’s health, respiratory, and nephrology [S13, S14, S15]",
+        "source_ids": [
+          "S13",
+          "S14",
+          "S15"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "rd_focus": {
+        "value": "Active pharmaceutical ingredients (APIs), formulations, biosimilars, vaccines, novel chemical entities (NCEs), and consumer wellness products, with focus areas including oncology, immunology/autoimmune disorders, nephrology, infectious diseases, and metabolic/primary care therapies [S13, S15]",
+        "source_ids": [
+          "S13",
+          "S15"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "regulatory_approvals": {
+        "value": "USFDA tentative approval for Olaparib Tablets (100 mg and 150 mg strengths) on November 7, 2025 [S6]; China regulatory approval for Venlafaxine ER Capsules [S6]; DCGI emergency use authorization (EUA) for ZyCoV-D two-dose vaccine [S7]",
+        "source_ids": [
+          "S6",
+          "S7"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "esg_highlights": {
+        "value": "Total Scope 1 and Scope 2 emissions stood at 2,89,737 tCO2e for reporting year FY 2025-26; renewable energy constituted 36% of total energy consumption (33,09,004 GJ) in FY 2025-26; waste disposal via co-processing achieved 28% for India operations in FY 2025-26 [S9]",
+        "source_ids": [
+          "S9"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "revenue": {
+        "value": "Consolidated revenue of ₹27,148 crore for fiscal period FY26 [S2]",
+        "source_ids": [
+          "S2"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "operating_margin": {
+        "value": "21.46% operating margin for FY 2026 [S4]",
+        "source_ids": [
+          "S4"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "pe_ratio": {
+        "value": "27.6 (Trailing Twelve Months, TTM, as of October 31, 2026) [S1]",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "executive_summary": {
+        "value": "Zydus Lifesciences Limited is a fully integrated global pharmaceutical company operating across generics, branded formulations, consumer wellness, biosimilars, and vaccines [S2, S13]. The company maintains a robust R&D and product pipeline focused on key therapeutic areas such as oncology, immunology, infectious diseases, and metabolic disorders [S13, S15]. Financial performance for fiscal year 2026 reflected consolidated revenues of ₹27,148 crore and an operating margin of 21.46% [S2, S4]. Regulatory progress includes approvals in major regulated markets like the US and China [S6], alongside ongoing ESG commitments including carbon neutrality targets for Scope 1 and 2 emissions by 2035 [S11].",
+        "source_ids": [
+          "S2",
+          "S4",
+          "S6",
+          "S11",
+          "S13",
+          "S15"
+        ],
+        "review_flags": []
+      }
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://www.smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+        "title": "[BOM: 532321|NSE : ZYDUSLIFE] ZYDUS LIFESCIENCES Financial Statement Analysis-Oct 31,2026",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S2",
+        "url": "https://mool.ai/research/nse/zyduslife",
+        "title": "Zydus Lifesciences (ZYDUSLIFE) research · Mool",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S3",
+        "url": "https://smart-investing.in/mainFinancials.php?Company=ZYDUS+LIFESCIENCES+LTD",
+        "title": "[BOM: 532321|NSE : ZYDUSLIFE] ZYDUS LIFESCIENCES Financial Statement Analysis-Jun 10,2026",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S4",
+        "url": "https://koalagains.com/stocks/NSE/ZYDUSLIFE",
+        "title": "Zydus Lifesciences Limited (ZYDUSLIFE) Stock Analysis & Key Metrics (2026)",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S5",
+        "url": "https://www.tipranks.com/stocks/in:zyduslife/drug-pipeline",
+        "title": "Zydus Lifesciences Limited (ZYDUSLIFE) Drug Pipeline – Trials, Approvals & Status Updates - TipRanks.com",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S6",
+        "url": "https://business-news-today.com/zydus-lifesciences-q2-profit-jumps-38-as-us-and-china-approvals-sharpen-global-expansion-strategy",
+        "title": "Zydus Lifesciences Q2 profit jumps 38% as US and China approvals sharpen",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S7",
+        "url": "https://zyduslife.com/news.html",
+        "title": "Zydus Group News - Latest Updates & Press Releases",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S8",
+        "url": "https://zyduslife.com/investor/admin/uploads/21/83/Zydus-Lifesciences-announces-successful-clinical-development-of-Pembrolizumab-biosimilar-FYB206--marking-a-milestone-toward-USFDA-filing.pdf",
+        "title": "Zydus Lifesciences announces successful clinical development of Pembrolizumab biosimilar FYB206, marking a milestone toward",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S9",
+        "url": "https://scanx.trade/stock-market-news/companies/zydus-reports-36-renewable-energy-in-fy26-brsr/45236447",
+        "title": "Zydus reports 36% renewable energy in FY26 BRSR",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S10",
+        "url": "https://zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf",
+        "title": "2025-2026.pdf - Zydus Lifesciences",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S11",
+        "url": "https://nsearchives.nseindia.com/corporate/Cadilahc_10072026170624_SubmissionofBRSR_202526.pdf",
+        "title": "July 10, 2026 BSE Limited Code",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S12",
+        "url": "https://zyduslife.com/public/pdf/ESG-Report-FY24-25.pdf",
+        "title": "REPORT - Zydus Lifesciences",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S13",
+        "url": "https://akta.pro/company-profiles/0003ycl/zydus-lifesciences",
+        "title": "Zydus Lifesciences company profile: firmographics, business model, customers, competitors | akta.pro",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S14",
+        "url": "https://futurecaps.com/portfolio/zydus-lifesciences-multibagger-analysis-2026",
+        "title": "Zydus Lifesciences Multibagger Stock 2026 Analysis",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S15",
+        "url": "https://dcfmodeling.com/blogs/vision/zyduslifens-mission-vision",
+        "title": "Mission Statement, Vision, & Core Values (2026) of Zydus Lifesciences (ZYDUSLIFENS)",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      }
+    ],
+    "warnings": [],
+    "coverage": 9,
+    "quality_flags": [
+      "ticker: no primary candidate cited",
+      "therapeutic_areas: no primary candidate cited",
+      "rd_focus: no primary candidate cited",
+      "regulatory_approvals: no primary candidate cited",
+      "esg_highlights: no primary candidate cited",
+      "revenue: no primary candidate cited",
+      "operating_margin: no primary candidate cited",
+      "pe_ratio: no primary candidate cited"
+    ]
+  },
+  {
+    "company": "Biocon Limited",
+    "status": "review_required",
+    "retrieved_at_utc": "2026-11-30T21:36:31.421094+00:00",
+    "fields": {
+      "ticker": {
+        "value": "NSE: BIOCON, BSE: 532523",
+        "source_ids": [
+          "S4",
+          "S14",
+          "S15"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "therapeutic_areas": {
+        "value": "Diabetes, oncology, immunology, and autoimmune diseases",
+        "source_ids": [
+          "S15",
+          "S16"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "rd_focus": {
+        "value": "Biosimilars, complex generic formulations, active pharmaceutical ingredients (APIs), and GLP-1 peptide therapies",
+        "source_ids": [
+          "S8",
+          "S13",
+          "S14"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "regulatory_approvals": {
+        "value": "U.S. FDA approval for Liraglutide Injection (February 2026); U.S. FDA approval for Yesintek (ustekinumab-kfce) single-dose prefilled autoinjectors (August 18, 2026); MHLW Japan approval for pegfilgrastim biosimilar (August 25, 2026)",
+        "source_ids": [
+          "S7",
+          "S8"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "esg_highlights": {
+        "value": "For reporting year FY2026, Biocon Limited reported Scope 1 direct emissions of 27,632 tCO2 and Scope 2 market-based indirect emissions of 25,503 tCO2 for Biocon Limited (standalone/BL), and Scope 1 emissions of 3,956 tCO2 and Scope 2 emissions of 79,949 tCO2 for Biocon Biologics (BBL). Total Scope 1 and Scope 2 emission reduction or avoidance was 100,890 MTCO2e for Generics and 157,530 tCO2e for Biosimilars.",
+        "source_ids": [
+          "S10",
+          "S11",
+          "S9"
+        ],
+        "review_flags": []
+      },
+      "revenue": {
+        "value": "Consolidated operating revenue of INR 16,927 crore (or consolidated total income of INR 17,270 crore / INR 1,726,950 lakh) for FY 2026",
+        "source_ids": [
+          "S2",
+          "S3"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "operating_margin": {
+        "value": "Not found",
+        "source_ids": [],
+        "review_flags": [
+          "missing"
+        ]
+      },
+      "pe_ratio": {
+        "value": "121.3 (Trailing basis, as of October 2026)",
+        "source_ids": [
+          "S4"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "executive_summary": {
+        "value": "Biocon Limited is an integrated biopharmaceutical company operating through segments such as Biosimilars, Research Services (Syngene International), and Generics. For FY 2026, the company reported consolidated operating revenue of INR 16,927 crore. Strategic milestones include the integration of Biocon Biologics and regulatory approvals for key products like Liraglutide and Yesintek in major markets.",
+        "source_ids": [
+          "S2",
+          "S3",
+          "S7",
+          "S8",
+          "S15"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://koalagains.com/stocks/NSE/BIOCON/past-performance",
+        "title": "Biocon Limited (BIOCON) Past Performance Analysis (2026)",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S2",
+        "url": "https://www.whalesbook.com/company/announcements/BIOCON",
+        "title": "Biocon Limited Announcements | Whalesbook",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S3",
+        "url": "https://ticker.finology.in/company/BIOCON",
+        "title": "Biocon Share Price, Stock Analysis & Financials",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S4",
+        "url": "https://www.stockfin.ai/deep-analysis/BIOCON-october-2026",
+        "title": "Biocon Ltd (BIOCON) — Stock Analysis October 2026 | StockFin.ai",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S5",
+        "url": "https://pharmaroz.com/company/biocon",
+        "title": "Biocon USFDA Status — Inspections, Form 483, OAI & Warning Letters | PharmaRoz",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S6",
+        "url": "https://www.ibef.org/industry/science-and-technology/showcase/biocon-ltd",
+        "title": "Biocon Ltd | Science and Technology | IBEF",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S7",
+        "url": "https://scanx.trade/stock-news/biocon-ltd",
+        "title": "Biocon Share News - Latest Updates, Live News & More | ScanX",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S8",
+        "url": "https://www.biocon.com/docs/Biocon_Integrated_Annual_Report_2026.pdf",
+        "title": "SCIENCE FOR PEOPLE ADVANCING IMPACT - Biocon",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S9",
+        "url": "https://www.biocon.com/docs/Biocon_BRSR_GRI_ESG_Databook_2026.pdf",
+        "title": "https://www.biocon.com/docs/Biocon_BRSR_GRI_ESG_Databook_2026.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S10",
+        "url": "https://nsearchives.nseindia.com/corporate/BIOCON_15072026151000_Biocon_AGM_Intimation.pdf",
+        "title": "https://nsearchives.nseindia.com/corporate/BIOCON_15072026151000_Biocon_AGM_Intimation.pdf",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S11",
+        "url": "https://beta.bseindia.com/xml-data/corpfiling/AttachHis/9aba3fcb-dde3-468b-bf62-f3f17a0434e0.pdf",
+        "title": "https://beta.bseindia.com/xml-data/corpfiling/AttachHis/9aba3fcb-dde3-468b-bf62-f3f17a0434e0.pdf",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S12",
+        "url": "https://www.bioconbiologics.com/docs/Biocon_Biologics_BRSR_GRI_ESG_Databook_2025.pdf",
+        "title": "[PDF] ADVANCING - Biocon Biologics",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S13",
+        "url": "https://trendlyne.com/equity/about/197/BIOCON/biocon-ltd",
+        "title": "Biocon company information, history, management and director details and CEO salary",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S14",
+        "url": "https://indiancompanies.in?p=18636",
+        "title": "Biocon Limited (NSE: BIOCON | BSE: 532523)",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S15",
+        "url": "https://akta.pro/company-profiles/0000czd/biocon",
+        "title": "Biocon company profile: firmographics, business model, customers, competitors | akta.pro",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S16",
+        "url": "https://www.globaldata.com/company-profile/biocon-ltd",
+        "title": "Biocon Ltd Company Profile - Biocon Ltd Overview - GlobalData",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S17",
+        "url": "https://nsearchives.nseindia.com/corporate/BIOCON_07052026233651_Covering_Letter_Press_Release.pdf",
+        "title": "https://nsearchives.nseindia.com/corporate/BIOCON_07052026233651_Covering_Letter_Press_Release.pdf",
+        "tier": "primary_candidate",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S18",
+        "url": "https://www.biocon.com/docs/SE-Biocon_Q4FY26_Earnings_PR.pdf",
+        "title": "https://www.biocon.com/docs/SE-Biocon_Q4FY26_Earnings_PR.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S19",
+        "url": "https://www.registerkaro.in/company/biocon-limited-L24234KA1978PLC003417",
+        "title": "Biocon Limited - Company Details, CIN, Directors & Financials | RegisterKaro",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      }
+    ],
+    "warnings": [],
+    "coverage": 8,
+    "quality_flags": [
+      "ticker: no primary candidate cited",
+      "therapeutic_areas: no primary candidate cited",
+      "rd_focus: no primary candidate cited",
+      "regulatory_approvals: no primary candidate cited",
+      "revenue: no primary candidate cited",
+      "operating_margin: missing",
+      "pe_ratio: no primary candidate cited",
+      "executive_summary: no primary candidate cited"
+    ]
+  },
+  {
+    "company": "Alkem Laboratories Limited",
+    "status": "review_required",
+    "retrieved_at_utc": "2026-11-30T21:36:51.565432+00:00",
+    "fields": {
+      "ticker": {
+        "value": "NSE: ALKEM, BSE: 539523 [S6]",
+        "source_ids": [
+          "S6"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "therapeutic_areas": {
+        "value": "Anti-infectives, gastroenterology, pain management, central nervous system (CNS), vitamins/minerals/nutrients, cardiac care, dermatology, anti-diabetic, cardiology, neurology, oncology [S13, S15, S16]",
+        "source_ids": [
+          "S13",
+          "S15",
+          "S16"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "rd_focus": {
+        "value": "Generic development, formulation innovation, lifecycle management, biosimilars, oncology, and nutraceuticals supported by R&D spend of approximately INR 400-1,000 crore annually [S8, S13, S14]",
+        "source_ids": [
+          "S8",
+          "S13",
+          "S14"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "regulatory_approvals": {
+        "value": "USFDA tentative approval for Bempedoic Acid and Ezetimibe on March 27, 2024; USFDA tentative approval for Rifaximin on November 4, 2025; USFDA tentative approvals on October 23, 2025 and March 20, 2026 [S6]. In FY25 and H1FY26, the company filed 11 ANDAs and secured 16 approvals, bringing cumulative approvals to 163 ANDAs and 2 NDAs as of September 30, 2025 [S5].",
+        "source_ids": [
+          "S5",
+          "S6"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "esg_highlights": {
+        "value": "Committed to reducing Scope 1 and Scope 2 GHG emissions by 42% by FY 2033 (based on FY 2023 baseline), achieving water neutrality by FY 2030, and ensuring >90% non-hazardous waste recycling [S11, S12].",
+        "source_ids": [
+          "S11",
+          "S12"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "revenue": {
+        "value": "INR 147.1 billion (consolidated basis, FY 2026) [S1]",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "operating_margin": {
+        "value": "17.68% (FY 2026 consolidated basis) [S4]",
+        "source_ids": [
+          "S4"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "pe_ratio": {
+        "value": "28.3x (trailing basis as of 26 Nov 2026) [S17]",
+        "source_ids": [
+          "S17"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "executive_summary": {
+        "value": "Alkem Laboratories Limited demonstrated solid operational and financial performance in FY 2026, delivering consolidated revenue of INR 147.1 billion (up 14% year-over-year) and an operating margin of 17.68% [S1, S4]. The company maintains a diversified therapeutic footprint across anti-infectives, gastroenterology, and chronic segments, while expanding its capabilities in complex generics, biosimilars, and specialty portfolios [S13, S15, S16]. Regulatory compliance remains strong across its manufacturing network, complemented by clear long-term environmental targets under its sustainability roadmap [S6, S11].",
+        "source_ids": [
+          "S1",
+          "S4",
+          "S6",
+          "S11",
+          "S13",
+          "S15",
+          "S16"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://simplywall.st/stocks/in/pharmaceuticals-biotech/nse-alkem/alkem-laboratories-shares/past",
+        "title": "Alkem Laboratories (NSEI:ALKEM) - Earnings & Revenue Performance - Simply Wall St",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S2",
+        "url": "https://www.stockmetric.net/nse/alkem-annual-report-analysis",
+        "title": "Alkem Laboratories Limited (NSE:ALKEM) Annual Report 2026 Analysis - Stock Metric",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S3",
+        "url": "https://simplywall.st/stocks/in/pharmaceuticals-biotech/bse-539523/alkem-laboratories-shares/health",
+        "title": "Alkem Laboratories (539523)  Balance Sheet & Financial Health Metrics - Simply Wall St",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S4",
+        "url": "https://koalagains.com/stocks/NSE/ALKEM/past-performance",
+        "title": "Alkem Laboratories Limited (ALKEM) Past Performance Analysis (2026)",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S5",
+        "url": "https://www.careratings.com/upload/CompanyFiles/PR/202601130130_Alkem_Laboratories_Limited.pdf",
+        "title": "[PDF] Alkem Laboratories Limited - Care Ratings",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S6",
+        "url": "https://pharmaroz.com/company/alkem",
+        "title": "Alkem Laboratories USFDA Status — Inspections, Form 483, OAI & Warning Letters | PharmaRoz",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S7",
+        "url": "https://synapse.patsnap.com/organization/20f91efba2f70447218ad626c7432fe3",
+        "title": "Alkem Laboratories Ltd. - Drug pipelines, Patents, Clinical trials - Synapse",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S8",
+        "url": "https://dcf-analysis.com/blogs/vision/alkemns",
+        "title": "Mission Statement, Vision, & Core Values (2026) of Alkem Laboratories (ALKEMNS)",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S9",
+        "url": "https://www.alkemlabs.com/investors/digital-annual-report-2023-24/pdf/business-responsibility-and-sustainability-report.pdf",
+        "title": "Alkem Laboratories Limited 104 Business Responsibility & Sustainability Report",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S10",
+        "url": "https://admin.alkemlabs.com/uploads/alkem_laboratories_sr_aed28c0dad.pdf",
+        "title": "https://admin.alkemlabs.com/uploads/alkem_laboratories_sr_aed28c0dad.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S11",
+        "url": "https://admin.alkemlabs.com/uploads/Sustainability_Report_2024_25_19da116339.pdf",
+        "title": "Untitled - your Strapi app - Alkem Laboratories",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S12",
+        "url": "https://www.alkemlabs.com/pdf/sustainability/Sustainability%20Report_FY%2022-23.pdf",
+        "title": "https://www.alkemlabs.com/pdf/sustainability/Sustainability%20Report_FY%2022-23.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S13",
+        "url": "https://futurecaps.com/portfolio/alkem-laboratories-multibagger-analysis-2026",
+        "title": "Alkem Laboratories Multibagger Stock 2026 Analysis",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S14",
+        "url": "https://dcfmodeling.com/blogs/vision/alkemns-mission-vision",
+        "title": "Mission Statement, Vision, & Core Values (2026) of Alkem Laboratories (ALKEMNS)",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S15",
+        "url": "https://www.globaldata.com/company-profile/alkem-laboratories-ltd",
+        "title": "Alkem Laboratories Ltd Company Profile - Alkem Laboratories Ltd Overview",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S16",
+        "url": "https://www.rathi.com/MediaGallery/ResDocs//201609011336103356259-Alkem_Laboratories_Limited.pdf",
+        "title": "https://www.rathi.com/MediaGallery/ResDocs//201609011336103356259-Alkem_Laboratories_Limited.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S17",
+        "url": "https://blinkx.in/insights/pe/alkem-laboratories-ltd-pe-ratio",
+        "title": "Alkem Laboratories PE Ratio | BlinkX",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S18",
+        "url": "https://www.smart-investing.in/pe-ratio.php?Company=ALKEM+LABORATORIES+LTD",
+        "title": "ALKEM LABORATORIES Price/Earnings(PE) Ratio-07 Aug,2026",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S19",
+        "url": "https://smart-investing.in/pe-ratio.php?Company=ALKEM+LABORATORIES+LTD",
+        "title": "ALKEM LABORATORIES Price/Earnings(PE) Ratio-16 May,2026",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S20",
+        "url": "https://www.nomuranow.com/portal/site/nnextranet/resources/assets/files/all.pdf",
+        "title": "Alkem Laboratories Limited (PDF)",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      }
+    ],
+    "warnings": [],
+    "coverage": 9,
+    "quality_flags": [
+      "ticker: no primary candidate cited",
+      "therapeutic_areas: no primary candidate cited",
+      "rd_focus: no primary candidate cited",
+      "regulatory_approvals: no primary candidate cited",
+      "esg_highlights: no primary candidate cited",
+      "revenue: no primary candidate cited",
+      "operating_margin: no primary candidate cited",
+      "pe_ratio: no primary candidate cited",
+      "executive_summary: no primary candidate cited"
+    ]
+  },
+  {
+    "company": "Mankind Pharma Limited",
+    "status": "review_required",
+    "retrieved_at_utc": "2026-11-30T21:37:11.136743+00:00",
+    "fields": {
+      "ticker": {
+        "value": "NSE: MANKIND [S1]",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "therapeutic_areas": {
+        "value": "Anti-infectives, cardiovascular, gastrointestinal, anti-diabetic, respiratory, women's healthcare, critical care, gynaecology, neuro/CNS, and vitamin, minerals and nutraceuticals (VMN) [S13, S14]",
+        "source_ids": [
+          "S13",
+          "S14"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "rd_focus": {
+        "value": "Formulation R&D, New Drug Discovery Research (NDDR), biotechnology, analytical R&D, intellectual property rights, biosimilars, recombinant therapeutic proteins, diagnostics, and novel therapies for diabetes and NASH [S5]",
+        "source_ids": [
+          "S5"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "regulatory_approvals": {
+        "value": "NPRA: SITAKRAFT 50 (Sitagliptin Film-Coated Tablets USP 50mg) on Jul 3, 2026; SITAKRAFT 100 (Sitagliptin Film-Coated Tablets USP 100mg) on Jul 3, 2026; STEMOGLIP-500 (Sitagliptin and Metformin Hydrochloride Film-Coated Tablets 50 mg/500 mg) on May 29, 2026; STEMOGLIP-1000 (Sitagliptin and Metformin Hydrochloride Film-Coated Tablets 50 mg/1000 mg) on May 29, 2026; STEMOGLIP-850 (Sitagliptin and Metformin Hydrochloride Film-Coated Tablets 50 mg/850 mg) on May 29, 2026 [S8]",
+        "source_ids": [
+          "S8"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "esg_highlights": {
+        "value": "In its FY2025-26 BRSR filing, Mankind Pharma disclosed Scope 1 emissions of 10,108 tCO2e and Scope 2 emissions of 29,954 tCO2e [S10]. Renewable electricity usage was reported at 62% [S10].",
+        "source_ids": [
+          "S10"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "revenue": {
+        "value": "₹14,278 crore (Consolidated, FY26) [S1]",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "operating_margin": {
+        "value": "19.1% (Consolidated, FY26) [S1]",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited",
+          "multiple margin observations in evidence; periods/definitions require reconciliation: [(19.1, 'S1'), (30.0, 'S2')]"
+        ]
+      },
+      "pe_ratio": {
+        "value": "44.6 (trailing on the last four quarters' profit, as of 23 October 2026) [S1]",
+        "source_ids": [
+          "S1"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      },
+      "executive_summary": {
+        "value": "Mankind Pharma Limited is an Indian pharmaceutical company engaged in the development, manufacture, and marketing of a diverse portfolio of acute and chronic therapeutic formulations and consumer healthcare products. In FY26, the company reported consolidated revenue of ₹14,278 crore and a net profit of ₹1,913 crore, with an EBIT-based operating margin of 19.1% [S1, S13, S14]. Its R&D activities focus on complex generics, biosimilars, and novel therapies such as diabetes and NASH [S5]. Environmental disclosures for FY2025-26 indicate Scope 1 emissions of 10,108 tCO2e and Scope 2 emissions of 29,954 tCO2e [S10].",
+        "source_ids": [
+          "S1",
+          "S5",
+          "S10",
+          "S13",
+          "S14"
+        ],
+        "review_flags": [
+          "no primary candidate cited"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://www.alphave.in/financials/mankind-pharma",
+        "title": "Mankind Pharma Financials — Balance Sheet, P&L & Ratios",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S2",
+        "url": "https://mcapital.in/company/mankind-pharma",
+        "title": "Mankind Pharma Share Price & Credit Ratings | MCapital",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S3",
+        "url": "https://www.roic.ai/quote/BSE-MANKIND/statistics",
+        "title": "Mankind Pharma Ltd. Statistics — MANKIND Key Data & Ratios | Roic AI",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S4",
+        "url": "https://simplywall.st/stocks/in/pharmaceuticals-biotech/nse-mankind/mankind-pharma-shares/past",
+        "title": "Mankind Pharma (NSEI:MANKIND) - Earnings & Revenue Performance - Simply Wall St",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S5",
+        "url": "https://www.mankindpharma.com/research-development",
+        "title": "R&D & Innovation | 730+ Scientists, 7 R&D Centres | Mankind Pharma",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S6",
+        "url": "https://synapse-patsnap-com.libproxy1.nus.edu.sg/organization/34a2b6b985ad248e4dbe55416748fec6",
+        "title": "Mankind Pharma Ltd. - Drug pipelines, Patents, Clinical trials - Synapse",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S7",
+        "url": "https://synapse.patsnap.com/organization/34a2b6b985ad248e4dbe55416748fec6",
+        "title": "Mankind Pharma Ltd. - Drug pipelines, Patents, Clinical trials - Synapse",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S8",
+        "url": "https://trial.medpath.com/organization/mankind-pharma",
+        "title": "Mankind Pharma Limited - MedPath Trial",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S9",
+        "url": "https://www.mankindpharma.com/wp-content/uploads/2026/02/ESG-Overview-FY-2024-25.pdf",
+        "title": "https://www.mankindpharma.com/wp-content/uploads/2026/02/ESG-Overview-FY-2024-25.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S10",
+        "url": "https://www.climes.io/companies/mankind-pharma",
+        "title": "Mankind Pharma: Carbon Disclosure, Scope 1, 2 and 3 | Climes",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S11",
+        "url": "https://www.mankindpharma.com/wp-content/uploads/2025/07/Business-Responsibility-Sustainability-Report.pdf",
+        "title": "https://www.mankindpharma.com/wp-content/uploads/2025/07/Business-Responsibility-Sustainability-Report.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S12",
+        "url": "https://india.rsustain.com/sample-brsr-report",
+        "title": "Sample BRSR Report 2026 | Free Download | BSE Format | RSustain India",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S13",
+        "url": "https://dcfmodeling.com/blogs/health/mankindns-financial-health",
+        "title": "Mission Statement, Vision, & Core Values (2026) of Mankind Pharma (MANKINDNS)",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      },
+      {
+        "id": "S14",
+        "url": "https://www.careratings.com/upload/CompanyFiles/PR/202604120434_Mankind_Pharma_Limited.pdf",
+        "title": "https://www.careratings.com/upload/CompanyFiles/PR/202604120434_Mankind_Pharma_Limited.pdf",
+        "tier": "secondary_or_unclassified",
+        "duplicate_of": ""
+      }
+    ],
+    "warnings": [],
+    "coverage": 9,
+    "quality_flags": [
+      "ticker: no primary candidate cited",
+      "therapeutic_areas: no primary candidate cited",
+      "rd_focus: no primary candidate cited",
+      "regulatory_approvals: no primary candidate cited",
+      "esg_highlights: no primary candidate cited",
+      "revenue: no primary candidate cited",
+      "operating_margin: no primary candidate cited",
+      "operating_margin: multiple margin observations in evidence; periods/definitions require reconciliation: [(19.1, 'S1'), (30.0, 'S2')]",
+      "pe_ratio: no primary candidate cited",
+      "executive_summary: no primary candidate cited"
+    ]
+  }
+]

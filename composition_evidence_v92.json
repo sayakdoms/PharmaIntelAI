@@ -1,0 +1,384 @@
+[
+  {
+    "company": "Dr. Reddy's Laboratories Limited",
+    "kind": "Emissions",
+    "scope": "Reported boundary",
+    "period": "FY2026",
+    "labels": [
+      "Scope 1",
+      "Scope 2"
+    ],
+    "values": [
+      116841,
+      57977
+    ],
+    "unit": "tCO2e",
+    "note": "Market-based Scope 2",
+    "url": "https://nsearchives.nseindia.com/corporate/DRREDDY_30062026193546_BRSR_signed.pdf",
+    "source_id": "S10",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Lupin Limited",
+    "kind": "Emissions",
+    "scope": "Reported boundary",
+    "period": "FY2026",
+    "labels": [
+      "Scope 1",
+      "Scope 2"
+    ],
+    "values": [
+      61951,
+      187863
+    ],
+    "unit": "tCO2e",
+    "note": "Market-based Scope 2",
+    "url": "https://www.lupin.com/uploads/Business_Responsibility_and_Sustainability_Report_6b86b188d5.pdf",
+    "source_id": "S10",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Aurobindo Pharma Limited",
+    "kind": "Emissions",
+    "scope": "Reported boundary",
+    "period": "FY2026",
+    "labels": [
+      "Scope 1",
+      "Scope 2"
+    ],
+    "values": [
+      912276,
+      533286
+    ],
+    "unit": "tCO2e",
+    "note": "Scope 2 method unspecified in excerpt",
+    "url": "https://www.climes.io/companies/aurobindo-pharma",
+    "source_id": "S10",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Mankind Pharma Limited",
+    "kind": "Emissions",
+    "scope": "Reported boundary",
+    "period": "FY2026",
+    "labels": [
+      "Scope 1",
+      "Scope 2"
+    ],
+    "values": [
+      10108,
+      29954
+    ],
+    "unit": "tCO2e",
+    "note": "Scope 2 method unspecified in excerpt",
+    "url": "https://www.climes.io/companies/mankind-pharma",
+    "source_id": "S10",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Dr. Reddy's Laboratories Limited",
+    "kind": "Emissions",
+    "scope": "Reported boundary",
+    "period": "FY2025",
+    "labels": [
+      "Scope 1",
+      "Scope 2"
+    ],
+    "values": [
+      142772,
+      94690
+    ],
+    "unit": "tCO2e",
+    "note": "Market-based Scope 2",
+    "url": "https://nsearchives.nseindia.com/corporate/DRREDDY_30062026193546_BRSR_signed.pdf",
+    "source_id": "S10",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Lupin Limited",
+    "kind": "Emissions",
+    "scope": "Reported boundary (location based)",
+    "period": "FY2026",
+    "labels": [
+      "Scope 1",
+      "Scope 2"
+    ],
+    "values": [
+      61951,
+      272713
+    ],
+    "unit": "tCO2e",
+    "note": "Location-based Scope 2",
+    "url": "https://www.lupin.com/uploads/Business_Responsibility_and_Sustainability_Report_6b86b188d5.pdf",
+    "source_id": "S10",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Biocon Limited",
+    "kind": "Emissions",
+    "scope": "Biocon Limited (BL)",
+    "period": "FY2026",
+    "labels": [
+      "Scope 1",
+      "Scope 2"
+    ],
+    "values": [
+      27632,
+      25503
+    ],
+    "unit": "tCO2",
+    "note": "Market-based Scope 2; business unit only, source unit retained",
+    "url": "https://www.biocon.com/docs/Biocon_BRSR_GRI_ESG_Databook_2026.pdf",
+    "source_id": "S9",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Biocon Limited",
+    "kind": "Emissions",
+    "scope": "Biocon Biologics (BBL)",
+    "period": "FY2026",
+    "labels": [
+      "Scope 1",
+      "Scope 2"
+    ],
+    "values": [
+      3956,
+      79949
+    ],
+    "unit": "tCO2",
+    "note": "Market-based Scope 2; business unit only, source unit retained",
+    "url": "https://www.biocon.com/docs/Biocon_BRSR_GRI_ESG_Databook_2026.pdf",
+    "source_id": "S9",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Dr. Reddy's Laboratories Limited",
+    "kind": "Renewables",
+    "scope": "Electricity",
+    "period": "FY2026",
+    "labels": [
+      "Renewable",
+      "Other (100 − renewable)"
+    ],
+    "values": [
+      78,
+      22
+    ],
+    "unit": "%",
+    "note": "Complement calculated; denominator and reporting boundary as stated",
+    "url": "https://nsearchives.nseindia.com/corporate/DRREDDY_30062026193546_BRSR_signed.pdf",
+    "source_id": "S10",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Lupin Limited",
+    "kind": "Renewables",
+    "scope": "Electricity (reported boundary)",
+    "period": "FY2026",
+    "labels": [
+      "Renewable",
+      "Other (100 − renewable)"
+    ],
+    "values": [
+      33,
+      67
+    ],
+    "unit": "%",
+    "note": "Complement calculated; denominator and reporting boundary as stated",
+    "url": "https://www.lupin.com/integrated-report-2026/img/reports/business-responsibility_sustainability-report.pdf",
+    "source_id": "S9",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Lupin Limited",
+    "kind": "Renewables",
+    "scope": "Energy (India)",
+    "period": "FY2026",
+    "labels": [
+      "Renewable",
+      "Other (100 − renewable)"
+    ],
+    "values": [
+      51,
+      49
+    ],
+    "unit": "%",
+    "note": "Complement calculated; denominator and reporting boundary as stated",
+    "url": "https://www.lupin.com/integrated-report-2026/img/reports/business-responsibility_sustainability-report.pdf",
+    "source_id": "S9",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Aurobindo Pharma Limited",
+    "kind": "Renewables",
+    "scope": "Total energy",
+    "period": "FY2026",
+    "labels": [
+      "Renewable",
+      "Other (100 − renewable)"
+    ],
+    "values": [
+      18.4,
+      81.6
+    ],
+    "unit": "%",
+    "note": "Complement calculated; denominator and reporting boundary as stated",
+    "url": "https://scanx.trade/stock-market-news/companies/aurobindo-pharma-submits-fy26-sustainability-report-with-esg-metrics/47314844",
+    "source_id": "S8",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Aurobindo Pharma Limited",
+    "kind": "Renewables",
+    "scope": "Electricity",
+    "period": "FY2026",
+    "labels": [
+      "Renewable",
+      "Other (100 − renewable)"
+    ],
+    "values": [
+      7.4,
+      92.6
+    ],
+    "unit": "%",
+    "note": "Complement calculated; denominator and reporting boundary as stated",
+    "url": "https://www.climes.io/companies/aurobindo-pharma",
+    "source_id": "S10",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Zydus Lifesciences Limited",
+    "kind": "Renewables",
+    "scope": "Total energy",
+    "period": "FY2026",
+    "labels": [
+      "Renewable",
+      "Other (100 − renewable)"
+    ],
+    "values": [
+      36,
+      64
+    ],
+    "unit": "%",
+    "note": "Complement calculated; denominator and reporting boundary as stated",
+    "url": "https://scanx.trade/stock-market-news/companies/zydus-reports-36-renewable-energy-in-fy26-brsr/45236447",
+    "source_id": "S9",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Mankind Pharma Limited",
+    "kind": "Renewables",
+    "scope": "Electricity",
+    "period": "FY2026",
+    "labels": [
+      "Renewable",
+      "Other (100 − renewable)"
+    ],
+    "values": [
+      62,
+      38
+    ],
+    "unit": "%",
+    "note": "Complement calculated; denominator and reporting boundary as stated",
+    "url": "https://www.climes.io/companies/mankind-pharma",
+    "source_id": "S10",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Biocon Limited",
+    "kind": "Renewables",
+    "scope": "Generics energy",
+    "period": "FY2026",
+    "labels": [
+      "Renewable",
+      "Other (100 − renewable)"
+    ],
+    "values": [
+      61,
+      39
+    ],
+    "unit": "%",
+    "note": "Complement calculated; denominator and reporting boundary as stated",
+    "url": "https://nsearchives.nseindia.com/corporate/BIOCON_15072026151000_Biocon_AGM_Intimation.pdf",
+    "source_id": "S10",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Biocon Limited",
+    "kind": "Renewables",
+    "scope": "Biosimilars energy",
+    "period": "FY2026",
+    "labels": [
+      "Renewable",
+      "Other (100 − renewable)"
+    ],
+    "values": [
+      56,
+      44
+    ],
+    "unit": "%",
+    "note": "Complement calculated; denominator and reporting boundary as stated",
+    "url": "https://nsearchives.nseindia.com/corporate/BIOCON_15072026151000_Biocon_AGM_Intimation.pdf",
+    "source_id": "S10",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Biocon Limited",
+    "kind": "Renewables",
+    "scope": "Syngene energy",
+    "period": "FY2026",
+    "labels": [
+      "Renewable",
+      "Other (100 − renewable)"
+    ],
+    "values": [
+      92,
+      8
+    ],
+    "unit": "%",
+    "note": "Complement calculated; denominator and reporting boundary as stated",
+    "url": "https://nsearchives.nseindia.com/corporate/BIOCON_15072026151000_Biocon_AGM_Intimation.pdf",
+    "source_id": "S10",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  },
+  {
+    "company": "Alkem Laboratories Limited",
+    "kind": "Regulatory",
+    "scope": "Cumulative filings including 2 NDAs",
+    "period": "September 30, 2025",
+    "labels": [
+      "Reported ANDA approvals",
+      "Reported NDA approvals",
+      "Arithmetic remainder"
+    ],
+    "values": [
+      163,
+      2,
+      24
+    ],
+    "unit": "count",
+    "note": "Source reports 189 cumulative filings including 2 NDAs; remainder is not pending approvals",
+    "url": "https://www.careratings.com/upload/CompanyFiles/PR/202601130130_Alkem_Laboratories_Limited.pdf",
+    "source_id": "S5",
+    "evidence": "Raw source excerpt omitted from public edition. Open the linked source to review the reported figures and boundary.",
+    "status": "review_required"
+  }
+]

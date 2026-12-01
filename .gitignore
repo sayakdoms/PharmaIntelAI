@@ -1,0 +1,35 @@
+# API credentials and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Research cache and local database
+.research_cache/
+research_store/
+*.sqlite3
+*.db
+
+# Local research outputs
+output/
+output_*/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+*.zip
