@@ -41,3 +41,36 @@ All observations require independent verification. Coverage is not accuracy. Con
 
 ## Tests
 `python -m unittest test_quantitative -v`
+
+## Research Publications & Documentation
+
+PharmaIntel AI V9.3 is accompanied by two research publications covering its technical architecture, mathematical methodology, engineering validation and potential business applications.
+
+| Publication | Format | Access |
+|---|---|---|
+| Executive Research Brief | 6-page PDF | [Read Research Brief](docs/PharmaIntel_AI_V9.3_Executive_Research_Brief.pdf) |
+| Technical Presentation | 20-slide PDF | [View Technical Presentation](docs/PharmaIntel_AI_V9.3_Technical_Presentation.pdf) |
+
+### Live Research Platform
+
+[Launch PharmaIntel AI V9.3](https://pharmaintel-ai.streamlit.app/)
+
+### Research at a Glance
+
+- 12 benchmark pharmaceutical companies
+- 177 core numerical observations
+- 20 quantitative metric categories
+- 14 archived development research reports
+- 14 passing automated tests
+- Live BYOK international research capability
+
+### Research Classification
+
+Independent Research & Development Project.
+
+Developed by Sayak Pranab Ghosh  
+MBA 2025–2027 | Operations & Marketing  
+Department of Management Studies, IIT Roorkee
+
+These documents are not peer-reviewed publications or institutional endorsements. All AI-retrieved observations require independent verification.
+
